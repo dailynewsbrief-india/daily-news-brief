@@ -1,0 +1,45 @@
+name: Set thumbnail
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script file, e.g. scripts/2026-12-11.json"
+        required: true
+      video_id:
+        description: "YouTube video ID, e.g. IROjs5BBuCw"
+        required: true
+jobs:
+  thumb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install pillow requests google-api-python-client google-auth
+      - name: Build and set thumbnail
+        env:
+          GOOGLE_CLIENT_SECRET_JSON: ${{ secrets.GOOGLE_CLIENT_SECRET_JSON }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          SCRIPT: ${{ github.event.inputs.script }}
+          VID: ${{ github.event.inputs.video_id }}
+        run: |
+          python - <<'EOF'
+          import json, os, sys
+          sys.path.insert(0, "engine")
+          import render
+          from google.oauth2.credentials import Credentials
+          from googleapiclient.discovery import build
+          from googleapiclient.http import MediaFileUpload
+          data = json.load(open(os.environ["SCRIPT"], encoding="utf-8"))
+          render.OUT.mkdir(exist_ok=True)
+          p = render.OUT / "thumb.jpg"; render.thumbnail(data, p)
+          cs = json.loads(os.environ["GOOGLE_CLIENT_SECRET_JSON"]); cs = cs.get("web") or cs.get("installed")
+          creds = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"], token_uri=cs["token_uri"],
+                              client_id=cs["client_id"], client_secret=cs["client_secret"],
+                              scopes=["https://www.googleapis.com/auth/youtube.upload"])
+          yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+          yt.thumbnails().set(videoId=os.environ["VID"], media_body=MediaFileUpload(str(p))).execute()
+          print("THUMBNAIL SET for", os.environ["VID"])
+          EOF
