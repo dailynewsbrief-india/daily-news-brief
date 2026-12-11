@@ -14,8 +14,10 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1920, 1080, 30
 OUT = Path("build")
 CHANNEL = "DAILY NEWS BRIEF"
-VOICE = os.environ.get("DNB_VOICE", "bm_george")  # Kokoro voice
+VOICES = os.environ.get("DNB_VOICES", "bm_george,bf_emma").split(",")  # Kokoro anchors: male, female
 SR = 24000
+SPEED = float(os.environ.get("DNB_SPEED", "1.3"))  # voice speed, 1.0 = normal
+SPEED_DISCLAIMER = 1.5
 
 SECTION_COLORS = {
     "markets": (0, 170, 140), "corporate": (40, 120, 230), "economy": (235, 150, 20),
@@ -87,20 +89,23 @@ def speakable(t):
     return re.sub(r"\s+", " ", t).strip()
 
 _pipe = None
-def tts(text, path, stub=False):
+def tts(text, path, stub=False, speed=1.0, voice=None):
     text = speakable(text)
     if stub:  # silent audio sized like speech (~2.6 words/sec) for local tests
-        n = int(SR * max(2.0, len(text.split()) / 2.6))
+        n = int(SR * max(1.5, len(text.split()) / (2.6 * speed)))
         with wave.open(str(path), "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(b"\0\0" * n)
         return
     global _pipe
+    voice = voice or VOICES[0]
     import numpy as np, soundfile as sf
     from kokoro import KPipeline
     if _pipe is None:
-        _pipe = KPipeline(lang_code=VOICE[0])
-    chunks = [a for _, _, a in _pipe(text, voice=VOICE, speed=1.0)]
-    pad = np.zeros(int(SR * 0.35), dtype="float32")
+        _pipe = {}
+    if voice[0] not in _pipe:
+        _pipe[voice[0]] = KPipeline(lang_code=voice[0])
+    chunks = [a for _, _, a in _pipe[voice[0]](text, voice=voice, speed=speed)]
+    pad = np.zeros(int(SR * 0.15), dtype="float32")
     sf.write(str(path), np.concatenate([pad] + [c.numpy() if hasattr(c, "numpy") else c for c in chunks] + [pad]), SR)
 
 # ---------------------------------------------------------------- footage
@@ -248,9 +253,19 @@ def markets_card(seg, date_txt, path):
 # ---------------------------------------------------------------- segment render
 def render_segment(i, seg, ctx):
     wd = ctx["work"]; date_txt = ctx["date_txt"]; seed = f"{ctx['date']}-{i}"
-    audio = wd / f"a{i:03d}.wav"; tts(seg["script"], audio, ctx["stub"])
-    dur = duration(audio) + 0.25
     typ = seg.get("type", "story")
+    speed = SPEED_DISCLAIMER if typ == "disclaimer" else SPEED
+    # two anchors: stories alternate; transitions use anchor 2; the rest use anchor 1
+    if seg.get("voice"):
+        voice = seg["voice"]
+    elif typ == "story":
+        voice = VOICES[(int(seg.get("rank", 1)) - 1) % len(VOICES)]
+    elif typ == "transition":
+        voice = VOICES[-1]
+    else:
+        voice = VOICES[0]
+    audio = wd / f"a{i:03d}.wav"; tts(seg["script"], audio, ctx["stub"], speed, voice)
+    dur = duration(audio) + 0.15
     col = accent(seg.get("section"))
     ov = wd / f"o{i:03d}.png"
     if typ == "story":
