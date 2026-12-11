@@ -1,4 +1,4 @@
-"""Daily News Brief - video engine.
+"""India Money Decoded (formerly Daily News Brief) - video engine.
 
 Reads a daily script JSON (scripts/YYYY-MM-DD.json), builds a narrated
 1080p video (AI voice + stock footage + on-screen graphics) and uploads it
@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1920, 1080, 30
 OUT = Path("build")
-CHANNEL = "DAILY NEWS BRIEF"
+CHANNEL = "INDIA MONEY DECODED"
 VOICES = os.environ.get("DNB_VOICES", "bm_george,bf_emma").split(",")  # Kokoro anchors: male, female
 SR = 24000
 SPEED = float(os.environ.get("DNB_SPEED", "1.3"))  # voice speed, 1.0 = normal
