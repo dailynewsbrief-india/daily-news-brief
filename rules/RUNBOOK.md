@@ -76,3 +76,11 @@ Field rules:
 - Word counts are within the ranges in section 2; the total is about 3,300-3,700 words.
 - Every number in a script or key_numbers is traceable to the PDF. No sentence of 8 or more consecutive words is copied from the newspaper.
 - A test render with `python engine/render.py scripts/FILE.json --stub-tts --no-upload --limit 6` passes.
+
+
+## Senior editor review gate (mandatory before publishing)
+1. After the JSON passes local validation, launch a separate AI "senior editor / analyst" (fresh subagent, not the writer) with: the script JSON, editorial_rules.md, this RUNBOOK, and the extracted newspaper text.
+2. The editor checks: facts and numbers against the papers; defamatory/accusatory wording; unverified reports stated as fact (must be attributed); political bias; investment-advice language; copying (>~12 identical words); clarity; mandatory disclaimer, 30 stories, title ≤70 chars.
+3. Output is `VERDICT: APPROVED` or `VERDICT: CHANGES REQUIRED` + numbered red flags (with exact replacements) + optional suggestions.
+4. Apply every red flag, re-validate, and send the revised script back for review.
+5. Maximum 3 review rounds. On APPROVED, publish automatically (user's standing instruction: no separate user approval needed). If still not approved after round 3, do NOT publish: tell the user the open issues in a short table and wait.
