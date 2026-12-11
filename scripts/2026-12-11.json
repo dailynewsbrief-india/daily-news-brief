@@ -1,0 +1,589 @@
+{
+ "date": "2026-12-11",
+ "date_label": "Friday, 11 December 2026",
+ "title": "Fed Hike Hits Markets, Tata Sons IPO Plan, India-EU FTA | 11 Dec 2026",
+ "description": "India's top 30 business and financial news stories for Friday, 11 December 2026, explained in simple language. We cover the US Federal Reserve's rate hike and its impact on Indian markets, Tata Sons' listing roadmap, the India-EU trade deal, record mutual fund redemptions, new RBI guidance on AI and proposed NBFC ownership norms, and more.\n\nMajor stories: US Fed raises rates to 4-4.25% | Sensex, Nifty fall ~1% | Tata Sons 180-day listing roadmap | EU clears India FTA signing | Equity MF inflows fall 79% | SAIL stake sale | IPO market record year | Inflation seen at 6.3% | JSW-MG Motor | SpiceJet | India-US trade talks\n\nSubscribe to Daily News Brief for a clear, neutral summary of India's business news every day.",
+ "thumbnail_text": "Fed hike, Tata Sons IPO plan, India-EU deal",
+ "tags": [
+  "Indian Business News",
+  "Stock Market News",
+  "Sensex Nifty Today",
+  "US Fed Rate Hike",
+  "Tata Sons IPO",
+  "India EU FTA",
+  "RBI News",
+  "Mutual Fund Flows",
+  "SAIL OFS",
+  "IPO News India",
+  "Indian Economy",
+  "Inflation India",
+  "SpiceJet News",
+  "JSW MG Motor",
+  "Business News Today"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "on_screen": "Today's top 30 business stories",
+   "sub": "Fed hike · Markets · Tata Sons · India-EU trade · RBI",
+   "script": "This is the Daily News Brief for Friday, the eleventh of December. Today: the US Federal Reserve raises rates again and Indian stocks slip, Tata Sons sends the RBI its listing roadmap, Europe clears the way for the India-EU trade deal, and mutual fund investors book profits at a record pace. Here are the thirty stories that matter.",
+   "visual": "mumbai skyline morning"
+  },
+  {
+   "type": "story",
+   "rank": 1,
+   "section": "Global Markets",
+   "headline": "US Fed raises rates again, signals more hikes in 2027",
+   "on_screen": "Fed funds rate now 4% to 4.25%",
+   "key_numbers": [
+    "+25 basis points",
+    "4-4.25% target range",
+    "US CPI 3.7%"
+   ],
+   "why": "Higher US rates make emerging markets like India less attractive for foreign money and strengthen the dollar.",
+   "script": "The US Federal Reserve has raised its key interest rate by 25 basis points, to a range of 4 to 4.25 percent. It is the second increase since September, and the Fed's own projections point to about 50 basis points more in 2027. The reason is stubborn inflation, which has stayed above the 2 percent goal for more than five years. Fresh data showed US consumer prices up 3.7 percent from a year ago in November, even as petrol prices eased. President Trump criticised the move and called for lower rates, but the Fed, led by Kevin Warsh, held its course. For India, the key point is money flows. Higher US rates and a firmer dollar raise the bar for investing in emerging markets, and could slow the recent return of foreign investors.",
+   "visual": "federal reserve building washington",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 2,
+   "section": "Financial Markets",
+   "headline": "Sensex, Nifty fall nearly 1% as IT and Reliance slide",
+   "on_screen": "Nifty closes at 25,719, down 0.94%",
+   "key_numbers": [
+    "Sensex -0.80%",
+    "Nifty IT -1.85%",
+    "Reliance -3%"
+   ],
+   "why": "The fall shows how quickly global rate worries can cool a strong domestic rally.",
+   "script": "Indian shares fell on Thursday after the Fed's decision. The Nifty 50 lost 0.94 percent to close at 25,719, and the Sensex fell 0.8 percent to 83,840. Information technology stocks led the decline. The Nifty IT index dropped 1.85 percent, with Infosys down about 2 percent and HCLTech down 3 percent, as investors worried that higher US rates could squeeze spending by American clients. Reliance Industries fell 3 percent, its fourth straight decline, and HDFC Bank slipped 1.4 percent. Some analysts called it profit-taking after a four-day rise, since the rate hike was widely expected. The rupee also weakened to around 92.7 to 92.8 per dollar as banks bought dollars for importers. The takeaway: after November's big rally, the market is now more sensitive to global signals.",
+   "visual": "stock market trading screen red",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 3,
+   "section": "Corporate & Business",
+   "headline": "Tata Sons sends RBI a 180-day listing roadmap",
+   "on_screen": "Listing clock starts only after shareholder approval",
+   "key_numbers": [
+    "180 days",
+    "Tata Trusts ~66% stake",
+    "Court hearing 21 Jan 2027"
+   ],
+   "why": "A Tata Sons listing could be India's largest IPO, but legal and shareholder hurdles still decide the timing.",
+   "script": "Tata Sons, the holding company of the Tata group, has told the Reserve Bank of India how it plans to list on the stock market. The RBI classifies Tata Sons as an upper-layer non-banking finance company, which makes listing mandatory, and it had rejected the company's request to avoid this in September. In a letter sent on Thursday, Tata Sons gave a timeline of 180 days, but that clock starts only after shareholders approve the plan. Right now, the company says it cannot even call a shareholder meeting because of certain quasi-judicial orders, and the plan also depends on a pending Bombay High Court case involving Tata Trusts, which hold about 66 percent of the company. The next hearing is on 21 January. If it goes ahead, this could become India's largest IPO, possibly in the second half of 2027.",
+   "visual": "corporate office tower mumbai",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 4,
+   "section": "Economy & Policy",
+   "headline": "EU clears India trade deal signing ahead of Modi visit",
+   "on_screen": "India-EU FTA set to be signed on 16 December",
+   "key_numbers": [
+    "€118 billion goods trade in 2025",
+    "91.4% of imports fully liberalised",
+    "4-nation tour"
+   ],
+   "why": "The EU deal could cut tariffs on most India-EU trade and widen markets for Indian exporters.",
+   "script": "The Council of the European Union has authorised the signing of the India-EU free trade agreement. The deal is now expected to be signed in Brussels on 16 December, during Prime Minister Narendra Modi's visit. After signing, it goes to the European Parliament for consent, and it is expected to take effect in the first half of 2027. On the EU side, tariffs will be fully removed on 91.4 percent of imports from India, with partial cuts taking coverage to almost 99 percent. Goods trade between the two sides was worth 118 billion euros in 2025. Mr Modi began his eight-day, four-nation tour in Prague on Thursday. He will also visit Canada, attend the G20 summit in Miami, and then travel to Belgium. For exporters, the EU signing is the trip's biggest economic milestone.",
+   "visual": "european union flags brussels",
+   "source": "Business Standard; Financial Express; Mint"
+  },
+  {
+   "type": "markets",
+   "as_of": "Closing and reported levels for Thursday, 10 Dec 2026, as printed in the 11 Dec papers",
+   "items": [
+    {
+     "label": "Sensex",
+     "value": "83,839.77",
+     "change": "-0.80%"
+    },
+    {
+     "label": "Nifty 50",
+     "value": "25,719.45",
+     "change": "-0.94%"
+    },
+    {
+     "label": "Nifty IT",
+     "value": "34,495.10",
+     "change": "-1.85%"
+    },
+    {
+     "label": "Rupee per $",
+     "value": "92.73-92.80",
+     "change": ""
+    },
+    {
+     "label": "Gold ($/oz)",
+     "value": "3,783",
+     "change": "-1.35%"
+    },
+    {
+     "label": "Silver ($/oz)",
+     "value": "45.6",
+     "change": "-3%+"
+    },
+    {
+     "label": "US Fed rate",
+     "value": "4.00-4.25%",
+     "change": "+25 bps"
+    },
+    {
+     "label": "Nikkei 225",
+     "value": "59,814",
+     "change": "+459 pts"
+    }
+   ],
+   "script": "A quick look at the markets as of Thursday's close. The Sensex ended at 83,840, down 0.8 percent, and the Nifty at 25,719, down 0.94 percent. The Nifty IT index fell 1.85 percent. The rupee closed between 92.73 and 92.8 per dollar, depending on the source. Gold traded near 3,783 dollars an ounce, down 1.35 percent, and silver fell more than 3 percent. In Asia, Japan's Nikkei rose 459 points."
+  },
+  {
+   "type": "transition",
+   "section": "Markets & Money",
+   "on_screen": "Funds, IPOs and the RBI",
+   "script": "Now to markets and money, starting with mutual funds."
+  },
+  {
+   "type": "story",
+   "rank": 5,
+   "section": "Financial Markets",
+   "headline": "Equity fund inflows crash 79% as investors book profits",
+   "on_screen": "Record ₹49,156 crore redeemed in November",
+   "key_numbers": [
+    "Net inflow ₹6,929 crore",
+    "Redemptions ₹49,156 crore",
+    "SIPs ₹31,965 crore"
+   ],
+   "why": "Heavy redemptions show retail investors using the rally to exit, which can reduce domestic support for stocks.",
+   "script": "Mutual fund investors used November's sharp rally to cash out. Net inflows into equity funds fell 79 percent from October to 6,929 crore rupees, the lowest in 42 months. Gross redemptions hit a record 49,156 crore rupees. The Nifty and Sensex had jumped more than 13 percent in November, their best month in over six years, driven by record foreign buying. Large-cap and thematic funds saw the biggest withdrawals, while mid-cap and small-cap funds still attracted money. Part of the cash moved to gold and silver exchange-traded funds. Monthly SIP contributions stayed close to 32,000 crore rupees, from nearly 100 million accounts. In short, long-term investors kept investing steadily, while others booked gains.",
+   "visual": "investor checking phone stock app",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 6,
+   "section": "Financial Markets",
+   "headline": "Gold and silver slide after Fed signals more hikes",
+   "on_screen": "Silver down 36% this year, gold down 12%",
+   "key_numbers": [
+    "Gold $3,783/oz",
+    "Silver $45.6/oz",
+    "Silver ETFs ₹9,278 crore"
+   ],
+   "why": "Higher US rates raise the cost of holding non-yielding metals, which matters after their huge 2025 rally.",
+   "script": "Precious metals fell after the Fed's decision. Internationally, gold traded near 3,783 dollars an ounce on Thursday evening, down 1.35 percent, while silver dropped more than 3 percent to 45.6 dollars. A firm dollar and the Fed's hawkish guidance weighed on both. The bigger picture is a sharp reversal. After a record rally in 2025, gold is down 12 percent this year and silver has fallen 36 percent. Analysts expect the metals to move within a range in the near term. Interestingly, Indian investors kept buying through funds. Gold exchange-traded funds drew 9,077 crore rupees in November and silver funds 9,278 crore rupees. Metal prices have turned volatile after last year's record run.",
+   "visual": "gold bars",
+   "source": "Business Standard"
+  },
+  {
+   "type": "story",
+   "rank": 7,
+   "section": "Financial Markets",
+   "headline": "Government's SAIL stake sale draws strong institutional demand",
+   "on_screen": "Institutions bid ₹13,500 crore, 6.74 times subscribed",
+   "key_numbers": [
+    "Up to 7% stake",
+    "Floor price ₹148",
+    "Bids ₹13,500 crore"
+   ],
+   "why": "Strong demand helps the government's disinvestment programme and shows appetite for state-run stocks.",
+   "script": "The government's offer for sale in Steel Authority of India got a strong start. On the first day, institutional investors bid about 13,500 crore rupees, subscribing their portion 6.74 times. The government is selling up to 7 percent, split into a 3.5 percent base offer and a 3.5 percent green shoe option, which it has decided to use fully. The floor price is 148 rupees a share, and the indicative bid price was higher, at about 154 rupees. Retail investors can bid from Friday. The disinvestment department's secretary said this would be the last stake sale in SAIL, as the government's holding falls below 60 percent from 65 percent. The response is a positive signal for the government's wider stake-sale plans.",
+   "visual": "steel plant furnace",
+   "source": "Financial Express; Business Standard"
+  },
+  {
+   "type": "story",
+   "rank": 8,
+   "section": "Financial Markets",
+   "headline": "IPO market heads for a third straight record year",
+   "on_screen": "₹1.71 lakh crore raised so far; ₹1.84 lakh crore expected",
+   "key_numbers": [
+    "116 IPOs so far",
+    "Oyo parent ₹3,350 crore IPO",
+    "Price band ₹12-13"
+   ],
+   "why": "A deep IPO pipeline keeps new investment options coming, but investors need to judge each issue's valuation.",
+   "script": "India's IPO market is set for a third straight record year. So far in 2026, 116 companies have raised about 1.71 lakh crore rupees, and with 12 more issues lined up, the total could reach about 1.84 lakh crore rupees, ahead of 2025. Bankers expect the momentum to continue into 2027, with 116 companies already approved by SEBI and 105 more waiting. Among the issues opening now is Prism, the parent of Oyo, which launches its 3,350 crore rupee offer today at 12 to 13 rupees a share. The company halved the issue size from its earlier plan, citing healthier cash flows. Separately, Encube Ethicals listed on Thursday at a 50 percent premium. The pipeline gives investors more listings to evaluate.",
+   "visual": "stock exchange building mumbai",
+   "source": "Mint; Business Standard"
+  },
+  {
+   "type": "story",
+   "rank": 9,
+   "section": "Banking & Finance",
+   "headline": "RBI asks bank boards to oversee AI use",
+   "on_screen": "Voluntary guidance: human override and kill switches advised",
+   "key_numbers": [
+    "Low, medium, high risk tiers",
+    "Board-approved AI strategy",
+    "Human assistance for customers"
+   ],
+   "why": "Clear AI rules shape how banks and lenders can automate decisions, and who is accountable when things go wrong.",
+   "script": "The Reserve Bank of India has issued its first dedicated guidance on artificial intelligence for the financial sector. The guidance is voluntary for now, but it asks banks, non-banking lenders and other regulated entities to bring AI under board-level oversight, with a board-approved strategy and clear accountability for AI-driven decisions. Each AI use case should be classified as low, medium or high risk, with stricter testing for higher-risk ones. Customers should be told when they are dealing with an AI system, and should still have access to human help. For AI agents, firms should be able to override or shut them down, including through a kill switch, and regularly test whether key services can run without AI. The message is simple: use AI, but stay in control of it.",
+   "visual": "bank server room technology",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 10,
+   "section": "Banking & Finance",
+   "headline": "RBI proposes tighter checks on major NBFC shareholders",
+   "on_screen": "Trusts may need RBI nod for new trustees",
+   "key_numbers": [
+    "25% defines significant holding",
+    "Feedback by 31 Dec 2026",
+    "Tata Trusts ~66% in Tata Sons"
+   ],
+   "why": "Stricter ownership rules could affect how control changes at large NBFCs, including group holding companies.",
+   "script": "The RBI has proposed tighter oversight of people who own or control non-banking finance companies. A significant holding is defined as 25 percent or more of an NBFC's equity, counting direct and indirect holdings and those of relatives or partners acting together. Under the draft, trusts that control or are significant shareholders in an NBFC would need the RBI's prior approval to add new trustees or beneficiaries. NBFCs would also need board-approved fit-and-proper criteria for such shareholders, along with continuous monitoring and a one-time assessment. Comments are open until 31 December. The proposal could be relevant for Tata Trusts, which hold about 66 percent of Tata Sons, an upper-layer NBFC.",
+   "visual": "reserve bank of india building",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 11,
+   "section": "Banking & Finance",
+   "headline": "Banks line up fresh capital as deposit growth lags loans",
+   "on_screen": "AU Small Finance Bank raises ₹6,000 crore via QIP",
+   "key_numbers": [
+    "QIP bids above ₹19,000 crore",
+    "₹7.9 lakh crore bond headroom",
+    "4 lenders, ₹19,000 crore equity"
+   ],
+   "why": "More capital and new funding routes help lenders keep credit growing when deposits are hard to raise.",
+   "script": "Lenders are building their war chests. AU Small Finance Bank raised 6,000 crore rupees through a qualified institutional placement, after bids of more than 19,000 crore rupees, and used its full 2,000 crore rupee green shoe option. Together, three mid-sized banks and one non-bank lender have raised or are raising over 19,000 crore rupees in equity, even though their capital levels are already comfortable. Separately, a Bank of Baroda report estimates that banks could raise an additional 7.9 lakh crore rupees through general-purpose bonds, which the RBI proposed allowing last week. This matters because deposit growth has struggled to keep up with loan demand, and new capital lets banks keep lending.",
+   "visual": "bank branch india",
+   "source": "Business Standard; Financial Express"
+  },
+  {
+   "type": "transition",
+   "section": "Economy, RBI & Policy",
+   "on_screen": "Prices, deficits and the fiscal math",
+   "script": "Now, the developments shaping India's economy."
+  },
+  {
+   "type": "story",
+   "rank": 12,
+   "section": "Economy & Policy",
+   "headline": "Retail inflation seen at 39-month high of 6.3% in November",
+   "on_screen": "Second month above RBI's 6% upper limit expected",
+   "key_numbers": [
+    "6.3% forecast",
+    "6.1% in October",
+    "Data due 14 Dec"
+   ],
+   "why": "Inflation above 6 percent keeps pressure on the RBI and limits room for rate relief.",
+   "script": "India's retail inflation probably rose to 6.3 percent in November, a 39-month high, according to a Mint poll of 20 economists. That is up from 6.1 percent in October. If confirmed, it would be the second straight month above the RBI's upper tolerance limit of 6 percent, and the sixth month above its 4 percent target. Economists point to sticky food prices for cereals, pulses, milk, eggs and edible oils, an unfavourable base effect, and higher input costs being passed on. Estimates range from 6.2 to 6.6 percent. The official numbers are due on 14 December. For households and borrowers, the key point is that price pressures are broadening, which makes it harder for the RBI to ease policy.",
+   "visual": "vegetable market india",
+   "source": "Mint"
+  },
+  {
+   "type": "story",
+   "rank": 13,
+   "section": "Economy & Policy",
+   "headline": "Current account deficit narrows, but balance of payments in red",
+   "on_screen": "October CAD $18.9 billion; BoP deficit $21.1 billion",
+   "key_numbers": [
+    "CAD $18.9 bn",
+    "Exports $50.4 bn, up ~47%",
+    "BoP deficit $21.1 bn"
+   ],
+   "why": "A weak overall balance of payments adds pressure on the rupee and India's foreign exchange buffers.",
+   "script": "India's current account deficit narrowed to 18.9 billion dollars in October, from 20 billion dollars a year earlier, according to RBI data. The main help came from exports, which jumped about 47 percent to 50.4 billion dollars. Still, the deficit widened sharply from 7.4 billion dollars in September, and for the first half of the year it rose to 44.5 billion dollars. The bigger worry is capital flows. The overall balance of payments showed a deficit of 21.1 billion dollars in October, against 9.9 billion dollars a year ago, as equity outflows continued and a scheme meant to attract dollars was closed. That combination explains why the rupee has remained under pressure.",
+   "visual": "container ship port cranes",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 14,
+   "section": "Economy & Policy",
+   "headline": "8th Pay Commission could cost up to 0.6% of GDP",
+   "on_screen": "Icra sees fiscal deficit at 4.4% to 4.5% in 2027-28",
+   "key_numbers": [
+    "0.4-0.6% of GDP",
+    "₹1.9-2.8 trillion extra",
+    "Arrears of 18+ months"
+   ],
+   "why": "A large pay bill could squeeze government spending on other priorities, including capital investment.",
+   "script": "The Eighth Central Pay Commission could add 0.4 to 0.6 percent of GDP to the Centre's costs in 2027-28, according to rating agency Icra. The commission is expected to report in mid-2027, but its recommendations would apply from January 2026, so arrears of at least 18 months could pile up. If the salary and pension bill rises 30 percent, the extra cost would be about 1.9 trillion rupees. A 40 percent rise would push it to about 2.8 trillion rupees. Icra says the government could still hold the fiscal deficit at 4.4 to 4.5 percent of GDP through a smaller subsidy bill, tighter discretionary spending and revenue measures. Some of the payout should also support consumption.",
+   "visual": "government office files",
+   "source": "Business Standard; Mint"
+  },
+  {
+   "type": "story",
+   "rank": 15,
+   "section": "Economy & Policy",
+   "headline": "Fewer rural households report rising income: Nabard survey",
+   "on_screen": "Only 26.7% saw income rise, down from 42.2%",
+   "key_numbers": [
+    "26.7% income up",
+    "51% unchanged",
+    "22% income down"
+   ],
+   "why": "Weak rural income growth can slow demand for everything from FMCG goods to two-wheelers.",
+   "script": "Rural India's income picture is softening. In the latest survey by Nabard, the rural development bank, only 26.7 percent of rural households said their income had increased compared with a year earlier. That is down sharply from 42.2 percent in the November 2025 round. More than half, about 51 percent, said their income was unchanged, while 22 percent reported a decline. Put simply, for roughly three out of four rural families, income did not grow this year. This matters well beyond villages. Rural households are a big source of demand for daily-use goods, two-wheelers, tractors and small loans. If their incomes stall, companies selling to them may see slower sales. The data is worth watching alongside the upcoming inflation numbers.",
+   "visual": "indian village farm field",
+   "source": "Financial Express; Business Standard"
+  },
+  {
+   "type": "story",
+   "rank": 16,
+   "section": "Political & Regulatory",
+   "headline": "Government drops mandatory SIM-binding for messaging apps",
+   "on_screen": "WhatsApp, Telegram get graded transition instead",
+   "key_numbers": [
+    "Original deadline 1 Jan 2027",
+    "Existing users protected",
+    "Rule issued 28 Nov 2025"
+   ],
+   "why": "The change spares millions of users disruption while still pushing apps to tackle fraud.",
+   "script": "The Department of Telecommunications has dropped the mandatory requirement for messaging apps such as WhatsApp and Telegram to stop working when the phone's linked SIM card is removed. The rule, issued in November 2025, was due to take effect from 1 January 2027. It aimed to curb cyber fraud, impersonation and so-called digital arrest scams. Under the revised approach, apps can move to SIM-binding in a graded way, so genuine users existing as of 31 December 2026 can keep using the services. Apps can automate the process where feasible, nudge users through in-app notices, and flag non-compliant accounts to other users. Industry bodies and digital rights groups had argued the rule was excessive.",
+   "visual": "smartphone messaging app",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 17,
+   "section": "Political & Regulatory",
+   "headline": "Telcos push back against Trai's proposed AI rules",
+   "on_screen": "Jio, Airtel, Vi want guidelines to be advisory",
+   "key_numbers": [
+    "Draft issued in October",
+    "6 months to comply sought",
+    "Risk-based AI rules"
+   ],
+   "why": "Extra sector-specific rules could raise compliance costs for telecom companies already under financial strain.",
+   "script": "Reliance Jio, Bharti Airtel and Vodafone Idea, the country's three biggest mobile operators, are resisting the telecom regulator's proposal to set rules for how they use artificial intelligence. Trai's October draft would require each operator to have its own AI policy, sort its AI tools by level of risk, and report serious AI-related incidents. In their submissions, the companies argued that separate telecom rules would duplicate existing laws, add compliance costs and hurt business. They questioned Trai's authority on this, and said any rules should come under a common national framework led by the IT ministry. They want the guidelines to be advisory, or at least six months to comply if made mandatory. The outcome will shape how AI is regulated across sectors.",
+   "visual": "telecom tower network",
+   "source": "Mint"
+  },
+  {
+   "type": "story",
+   "rank": 18,
+   "section": "Economy & Policy",
+   "headline": "Highways ministry woos private money with new toll-plus-annuity model",
+   "on_screen": "Barrier-free tolling to add ₹15,000 crore a year",
+   "key_numbers": [
+    "Extra 25% risk-free annuity",
+    "40% viability gap funding",
+    "₹15,000 crore NHAI revenue"
+   ],
+   "why": "Better project economics could revive private investment in highways, which has largely relied on public money.",
+   "script": "Two moves this week aim to improve highway finances. First, the road transport ministry released a new public-private partnership model for roads with uncertain traffic. Under this build-operate-transfer model, the government will give developers an extra 25 percent of the project cost as a risk-free annuity, on top of the 40 percent viability gap funding already allowed. The goal is to bring private money back into greenfield highways, where most projects are currently publicly funded. Second, minister Nitin Gadkari said barrier-free tolling using multi-lane free flow technology will add about 15,000 crore rupees a year to NHAI's revenue. Together, they point to a push to share the financing burden with private players.",
+   "visual": "india highway construction",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "transition",
+   "section": "Corporate India & Business",
+   "on_screen": "Deals, airlines and IT",
+   "script": "Moving from policy to developments across corporate India."
+  },
+  {
+   "type": "story",
+   "rank": 19,
+   "section": "Corporate & Business",
+   "headline": "JSW becomes largest shareholder in MG Motor India",
+   "on_screen": "JSW stake rises to 47.5%; SAIC falls to 38.7%",
+   "key_numbers": [
+    "47.5% from 35%",
+    "SAIC 38.7% from 49%",
+    "15% PV share target by 2030"
+   ],
+   "why": "The deal deepens Indian control of a Chinese-linked carmaker and adds a strong new player in passenger vehicles.",
+   "script": "JSW Group is raising its stake in JSW MG Motor India to 47.5 percent from 35 percent, making it the single largest shareholder in its joint venture with China's SAIC Motor. SAIC's holding will fall to 38.7 percent from 49 percent, and other Indian shareholders will hold 13.8 percent. The deal needs government and regulatory approvals. JSW will put fresh capital into the company to increase local production, launch new models and expand its Halol plant in Gujarat. The move comes a week after JSW launched its own passenger vehicle business, JSW Motors. The group aims to capture 15 percent of India's car market by 2030 through its two automotive ventures.",
+   "visual": "car factory assembly line",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 20,
+   "section": "Corporate & Business",
+   "headline": "SpiceJet shares suspended; flights stay grounded till 17 December",
+   "on_screen": "Airline moves appellate tribunal against BSE action",
+   "key_numbers": [
+    "Flights halted till 17 Dec",
+    "Results pending since May",
+    "SAT hearing on 11 Dec"
+   ],
+   "why": "The crisis tests SpiceJet's ability to survive and leaves shareholders unable to trade on the BSE.",
+   "script": "SpiceJet's troubles deepened on two fronts. The BSE has suspended trading in its shares after the airline failed to file pending financial results, including for the June quarter, despite a warning. SpiceJet has challenged this before the Securities Appellate Tribunal, with a hearing on Friday. Meanwhile, its planes will stay grounded until at least 17 December, as the aviation regulator is not yet satisfied about its financial and operational readiness. The airline halted all scheduled flights from 5 December due to a lack of funds, and its statutory auditor resigned the same day. SpiceJet says it is working to file its results soon and is appointing a new auditor. The government says protecting passengers is its focus.",
+   "visual": "airplane parked airport tarmac",
+   "source": "Business Standard; Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 21,
+   "section": "Corporate & Business",
+   "headline": "Wipro turns to outside talent to revive growth",
+   "on_screen": "8 of 10 recent senior hires are external",
+   "key_numbers": [
+    "Revenue $10.48 billion",
+    "Down 0.3%, third straight decline",
+    "4 hires from Accenture"
+   ],
+   "why": "Wipro's turnaround efforts matter for the IT sector as AI changes how services are bought and delivered.",
+   "script": "Wipro is bringing in outsiders to rebuild its leadership team. The company has made at least 10 global leadership appointments in the past eight months, and eight of them are external hires, four from Accenture. The roles cover consulting, artificial intelligence, global capability centres and key client businesses. It marks a shift for chief executive Srini Pallia, who earlier relied mostly on internal talent. The pressure is clear. Wipro's revenue in the last financial year was 10.48 billion dollars, down 0.3 percent, its third straight yearly decline. Weak demand, uncertainty in West Asia and the risk that AI automates traditional IT work have made the turnaround harder.",
+   "visual": "it office software engineers",
+   "source": "Mint"
+  },
+  {
+   "type": "story",
+   "rank": 22,
+   "section": "Corporate & Business",
+   "headline": "Instamart pulls back from smaller cities as quick commerce shifts",
+   "on_screen": "Swiggy, Eternal shares up 10% and 7% in two days",
+   "key_numbers": [
+    "Instamart Ebitda loss ₹900 crore",
+    "1,240 dark stores",
+    "Blinkit order value up 79%"
+   ],
+   "why": "Quick commerce is moving from expansion at any cost to a focus on profitability.",
+   "script": "Swiggy's quick commerce arm, Instamart, plans to exit some smaller markets, mainly in tier-two and tier-three cities, as it reviews whether operations there can pay off. Reports say about 340 jobs have also been cut. Investors welcomed the shift, with Swiggy shares rising 10 percent and Eternal 7 percent over two days. Swiggy investors like the focus on profits, while Eternal investors expect its Blinkit business to gain market share. The numbers explain why. Instamart's adjusted operating loss widened to 900 crore rupees last quarter, while Blinkit's order value grew 79 percent and it reported a positive adjusted operating profit. Analysts say competition in quick commerce may now be easing.",
+   "visual": "delivery rider scooter city",
+   "source": "Mint; Business Standard"
+  },
+  {
+   "type": "story",
+   "rank": 23,
+   "section": "Corporate & Business",
+   "headline": "Amazon launches inventory-led export model for Indian sellers",
+   "on_screen": "Target: 10% of India's textile retail exports by 2030",
+   "key_numbers": [
+    "$27 billion exports enabled",
+    "$80 billion target",
+    "$48 billion investment plan"
+   ],
+   "why": "Easier exports could help small manufacturers tap global demand without handling customs and logistics.",
+   "script": "Amazon has launched a new export model for Indian sellers that uses recently relaxed foreign investment rules. Under this model, Amazon buys the product directly from the Indian seller when an overseas customer places an order, and takes care of export paperwork, logistics and compliance. Sellers get paid the full cost upfront. Amazon has also set a goal of enabling 10 percent of India's annual textile and apparel retail exports by 2030. The company says it has already enabled 27 billion dollars in cumulative e-commerce exports, through more than 240,000 sellers, and is targeting 80 billion dollars. This comes alongside its plan to invest 48 billion dollars in India between 2026 and 2030.",
+   "visual": "warehouse packages shipping",
+   "source": "Financial Express; Business Standard"
+  },
+  {
+   "type": "story",
+   "rank": 24,
+   "section": "Corporate & Business",
+   "headline": "Hotels raise year-end room rates by 8-10%",
+   "on_screen": "Five-star Goa stays from ₹40,000 a night",
+   "key_numbers": [
+    "Rates up 8-10%",
+    "Dec quarter ~30% of revenue",
+    "RevPAR up 26% in October"
+   ],
+   "why": "Strong pricing power supports hotel earnings in their most important quarter.",
+   "script": "A surge in affluent domestic travel is lifting hotel prices this holiday season. Major chains have raised room rates by 8 to 10 percent over last year for the Christmas and New Year period. In Goa, a night at a five-star beach property may now start at 40,000 rupees or more, before taxes. Hotels are benefiting from both higher rates and better occupancy this year, and industry revenue per available room grew 26 percent in October. The December quarter is crucial for the industry. Last financial year, it contributed around 30 percent of annual revenue for both Indian Hotels and ITC Hotels. For hotel companies, strong pricing in their busiest quarter supports earnings.",
+   "visual": "luxury hotel pool resort",
+   "source": "Mint"
+  },
+  {
+   "type": "story",
+   "rank": 25,
+   "section": "Corporate & Business",
+   "headline": "Coal India signs pact to explore nickel mining in Canada",
+   "on_screen": "Non-binding deal with Kinterra includes nickel offtake",
+   "key_numbers": [
+    "Equity stake to be explored",
+    "Long-term offtake",
+    "Processing in India planned"
+   ],
+   "why": "Securing critical minerals abroad supports India's battery and energy-transition supply chains.",
+   "script": "State-owned Coal India has signed a non-binding agreement with Canada's Kinterra Capital to study taking a stake in a Canadian nickel mining project. The pact also covers a long-term arrangement to buy nickel concentrate, and the two sides will look at setting up nickel processing facilities in India. Nickel is a key input for electric vehicle batteries and steel. It is part of Coal India's effort to reduce its reliance on thermal coal and build a presence in critical minerals. It also matches a wider theme. Chief Economic Adviser V Anantha Nageswaran said this week that securing critical resources and building resilient supply chains over the next 20 to 25 years is vital for India.",
+   "visual": "mining excavator open pit",
+   "source": "Mint; Financial Express"
+  },
+  {
+   "type": "transition",
+   "section": "Global Markets & Geopolitics",
+   "on_screen": "Trade, energy and AI",
+   "script": "Turning now to global developments that matter for India."
+  },
+  {
+   "type": "story",
+   "rank": 26,
+   "section": "Geopolitics",
+   "headline": "India-US trade deal close, but not ready for G20 announcement",
+   "on_screen": "Rubio: a few more weeks needed",
+   "key_numbers": [
+    "G20 summit 14-15 Dec",
+    "4-pillar energy partnership",
+    "Critical minerals added"
+   ],
+   "why": "A US trade deal would reduce tariff uncertainty for Indian exporters, but the timing keeps slipping.",
+   "script": "The United States and India are close to a trade deal, but it will not be announced at the G20 summit in Miami next week. US Secretary of State Marco Rubio said the remaining hurdles are not insurmountable and need a few more weeks of attention, adding that talks with India are further along than with Canada. In a related step, the two countries formally launched an Energy Security Partnership on Thursday. It covers oil and gas, power, new fuels and technologies, and a new critical minerals pillar. India and the US are also working on agreements in coal gasification, strategic petroleum reserves and methane hydrates research. For markets, the deal's timing remains the key watch point.",
+   "visual": "cargo containers port usa",
+   "source": "Business Standard; Financial Express; Mint"
+  },
+  {
+   "type": "story",
+   "rank": 27,
+   "section": "Geopolitics",
+   "headline": "India, UK work to settle Scotch row, deepen finance ties",
+   "on_screen": "UK to invest £1.7 billion in India by 2031",
+   "key_numbers": [
+    "Scotch duty 150% to 75%",
+    "£1.7 billion investment",
+    "50,000 litres released"
+   ],
+   "why": "Smooth implementation is key for the trade deal's credibility and for UK investment in India.",
+   "script": "India and the UK are working to resolve a dispute over duties on bulk Scotch whisky under their trade agreement. The deal halves the duty on eligible Scotch from 150 percent to 75 percent, but Indian customs questioned how some imports were classified. The UK said 50,000 litres of detained whisky would be released and guarantees returned. At the 14th Economic and Financial Dialogue, Finance Minister Nirmala Sitharaman and UK Chancellor John Healey said implementation issues would be worked through. The UK's development finance arm will also invest 1.7 billion pounds in India by 2031, in renewables and electric vehicles. Both sides are also working on dual listings between London and GIFT City.",
+   "visual": "london city financial district",
+   "source": "Mint; Business Standard; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 28,
+   "section": "Global Markets",
+   "headline": "Qatar LNG resumes; India pitches ports for oil transfers",
+   "on_screen": "Up to 3 Qatari LNG cargoes due in December",
+   "key_numbers": [
+    "Up to 3 cargoes",
+    "Kochi fees cut 80%",
+    "~12 transfers last month"
+   ],
+   "why": "More reliable gas and safer oil logistics reduce India's exposure to West Asia supply shocks.",
+   "script": "There is some relief on energy supplies from West Asia. Qatar's liquefied natural gas shipments to India have resumed slowly, with up to three cargoes expected in December, according to Bharat Petroleum. Supplies had stopped after attacks damaged Qatar's Ras Laffan facility in March, and further recovery depends on whether QatarEnergy lifts its force majeure at the end of December. Meanwhile, Indian ports want more ship-to-ship oil transfers, as attacks on tankers make Gulf hubs riskier. India's west coast is outside the conflict zone, which lowers insurance costs. Kochi has cut related fees by 80 percent for two years, and about a dozen transfers took place off India last month.",
+   "visual": "lng tanker ship sea",
+   "source": "Mint; Financial Express"
+  },
+  {
+   "type": "story",
+   "rank": 29,
+   "section": "Global Markets",
+   "headline": "Nvidia flags AI funding strains; Nscale pauses data centre",
+   "on_screen": "Blue Owl shelves data centre sale worth up to $25 billion",
+   "key_numbers": [
+    "Huang salary $1",
+    "$189 million stock forfeited",
+    "Blue Owl deal up to $25 bn shelved"
+   ],
+   "why": "Strain in AI funding matters for global tech valuations and for Indian IT firms selling AI services.",
+   "script": "Signs of stress are showing in the global AI boom. In a delayed quarterly filing, Nvidia disclosed risks from government probes, shareholder lawsuits and possible export-control penalties, and confirmed that chief executive Jensen Huang, who returned in November after briefly stepping aside, will take a salary of one dollar a year and has given up about 189 million dollars in unvested stock. Nvidia also said, for the first time, that the data centre companies it works with are finding it harder to raise money and to get land and electricity. That warning is already playing out. Nvidia-backed Nscale has paused a West Virginia data centre meant for Anthropic, citing financing. Blue Owl has shelved a sale of Asia-Pacific data centres valued at up to 25 billion dollars. Fitch also warned that complex AI debt could spread losses across markets.",
+   "visual": "data center server racks",
+   "source": "Business Standard; Mint"
+  },
+  {
+   "type": "story",
+   "rank": 30,
+   "section": "Corporate & Business",
+   "headline": "Reliance, ONGC Videsh reportedly near Venezuela oil deal",
+   "on_screen": "Joint deal with Spain's Repsol, per sources",
+   "key_numbers": [
+    "Petrocarabobo 1 project",
+    "Orinoco Belt",
+    "Announcement possible this month"
+   ],
+   "why": "Access to Venezuelan oil could diversify crude supply for Indian refiners at a time of West Asia risk.",
+   "script": "According to a Bloomberg report citing people familiar with the matter, Reliance Industries and ONGC Videsh are nearing an agreement with Spain's Repsol to jointly run an oil project in Venezuela. Under the expected deal, Venezuela's state oil company would hand over operation of the Petrocarabobo 1 project in the oil-rich Orinoco Belt to the new joint venture. An announcement could come as soon as this month, though terms are still being finalised and timing could slip. Venezuela holds some of the world's largest oil and gas reserves, and the deal comes nearly a year after a US-backed interim administration took charge there. For Indian refiners, more sources of crude reduce dependence on West Asia.",
+   "visual": "oil field pump jack",
+   "source": "Financial Express"
+  },
+  {
+   "type": "outro",
+   "on_screen": "That's the brief for today",
+   "script": "That's the brief for today. The big theme is higher global interest rates meeting a domestic market that is booking profits after a strong run. If you found this useful, please subscribe for tomorrow's edition. This video is for informational and educational purposes only. It is not investment advice. Please conduct your own research before making any financial decisions."
+  }
+ ]
+}
