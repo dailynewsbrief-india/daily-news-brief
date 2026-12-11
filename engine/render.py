@@ -289,10 +289,9 @@ def left_shade(img):
     img.alpha_composite(black)
 
 def story_frame(seg, sents, k, date_txt, n_total, path):
-    img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); left_shade(img); d = ImageDraw.Draw(img)
     col = accent(seg.get("section"))
     chrome(d, date_txt)
-    d.rounded_rectangle([60, 130, 1240, H - 90], 20, fill=(0, 0, 0, 255))   # solid black panel behind all text; footage itself is left untouched
     tag = f"{seg.get('section','News').upper()}  ·  {int(seg.get('rank',0)):02d}/{n_total}"
     d.text((90, 150), tag, font=font(26), fill=col)
     f_hl, hl_lines, _ = fit_lines(d, seg.get("headline", ""), 52, 1700, 2, True)
@@ -327,12 +326,12 @@ def story_frame(seg, sents, k, date_txt, n_total, path):
         lh = int(f.size * 1.3)
         if i == k:
             box = Image.new("RGBA", (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(box)
-            bd.rounded_rectangle([bx - 30, y - 10, bx + bw, y + h - 20], 16, fill=(34, 42, 62, 255))
+            bd.rounded_rectangle([bx - 30, y - 10, bx + bw, y + h - 20], 16, fill=(18, 26, 44, 250))
             bd.rectangle([bx - 30, y - 10, bx - 20, y + h - 20], fill=col + (255,))
             img.alpha_composite(box); d = ImageDraw.Draw(img)
             colr = (255, 255, 255)
         else:
-            colr = (195, 200, 214) if i < k else (170, 176, 192)
+            colr = (150, 156, 172) if i < k else (120, 126, 142)
             d.ellipse([bx - 2, y + lh // 2 - 6, bx + 10, y + lh // 2 + 6], fill=colr)
         for ln in lines:
             d.text((bx + 26, y), ln, font=f, fill=colr); y += lh
