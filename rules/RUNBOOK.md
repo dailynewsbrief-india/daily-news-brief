@@ -1,4 +1,4 @@
-# DAILY RUNBOOK - Daily News Brief
+# DAILY RUNBOOK - India Money Decoded (formerly Daily News Brief)
 
 Read this first, then `rules/editorial_rules.md` (the editorial rules from the "News videos" project).
 The editorial rules decide WHAT goes in the video and HOW it is written.
@@ -84,3 +84,7 @@ Field rules:
 3. Output is `VERDICT: APPROVED` or `VERDICT: CHANGES REQUIRED` + numbered red flags (with exact replacements) + optional suggestions.
 4. Apply every red flag, re-validate, and send the revised script back for review.
 5. Maximum 3 review rounds. On APPROVED, publish automatically (user's standing instruction: no separate user approval needed). If still not approved after round 3, do NOT publish: tell the user the open issues in a short table and wait.
+
+## Channel name (changed 11 Dec 2026)
+- Channel name is now **India Money Decoded** (handle still @DailyNewsBriefIndia unless changed).
+- In every script: intro says "This is India Money Decoded for <day>..."; description ends "Subscribe to India Money Decoded for a clear, neutral summary of India's business news every day."
