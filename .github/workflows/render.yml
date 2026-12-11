@@ -44,6 +44,7 @@ jobs:
         run: |
           extra=""
           if [ "${{ github.event.inputs.upload }}" = "no" ]; then extra="--no-upload"; fi
+          if [ "${{ github.event.inputs.upload }}" = "unlisted" ]; then export DNB_PRIVACY=unlisted; fi
           python engine/render.py "${{ steps.pick.outputs.file }}" $extra
       - uses: actions/upload-artifact@v4
         if: always() && steps.pick.outputs.file != ''
