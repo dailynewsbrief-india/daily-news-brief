@@ -117,7 +117,8 @@ BLOCK = {"bird", "pigeon", "animal", "wildlife", "nature", "flower", "insect", "
          "love", "wedding", "firework", "jellyfish", "squirrel", "fantasy", "abstract", "particle", "smoke", "fire",
          "candle", "religion", "church", "temple", "statue", "protest", "war", "soldier", "army", "gun", "weapon",
          "explosion", "halloween", "skull", "zombie", "space", "planet", "galaxy", "star", "moon", "kid", "child",
-         "baby", "girl", "boy", "model", "fashion", "dance", "party", "beer", "drink", "cocktail", "sexy", "bikini"}
+         "baby", "girl", "boy", "model", "fashion", "dance", "party", "beer", "drink", "cocktail", "sexy", "bikini",
+         "bitcoin", "cryptocurrency", "crypto", "brexit", "iceberg", "arctic", "glacier", "ice", "toy", "game", "cartoon"}
 FOOTAGE_LOG = []
 
 def _norm(w):
@@ -134,7 +135,7 @@ def _search(key, q):
         "key": key, "q": q[:90], "per_page": 60, "safesearch": "true", "video_type": "film"}, timeout=30)
     return r.json().get("hits", [])
 
-def _pick(hits, qwords):
+def _pick(hits, qwords, subject):
     need = 2 if len(qwords) >= 2 else 1   # every tag match must cover most of the query, not one loose word
     best = []
     for h in hits:
@@ -142,7 +143,7 @@ def _pick(hits, qwords):
             continue
         tags = _words(h.get("tags", "").replace(",", " "))
         hit = len(tags & qwords)
-        if hit < need or (tags & (BLOCK - qwords)):
+        if subject not in tags or hit < need or (tags & (BLOCK - qwords)):
             continue
         best.append((hit, h.get("downloads", 0), h))
     best.sort(key=lambda x: (-x[0], -x[1]))
@@ -157,7 +158,8 @@ def footage(queries, seed, workdir, label=""):
     rnd = random.Random(seed)
     for q in queries:
         try:
-            cands = _pick(_search(key, q), _words(q))
+            subject = next((_norm(w) for w in re.findall(r"[a-zA-Z]+", q) if w.lower() not in STOP and len(w) > 2), "")
+            cands = _pick(_search(key, q), _words(q), subject)
         except Exception as e:
             print("footage error:", q, e); continue
         if not cands:
