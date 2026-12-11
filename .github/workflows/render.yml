@@ -1,0 +1,56 @@
+name: Build and upload daily video
+on:
+  push:
+    paths: ["scripts/*.json"]
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script file, e.g. scripts/2026-12-11.json"
+        required: true
+      upload:
+        description: "Upload to YouTube (yes/no)"
+        default: "yes"
+concurrency: { group: render, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Pick script
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.script }}" ]; then f="${{ github.event.inputs.script }}";
+          else f=$(git diff --name-only HEAD~1 HEAD -- 'scripts/*.json' | grep -v sample | tail -1); fi
+          echo "file=$f" >> $GITHUB_OUTPUT; echo "Script: $f"
+      - name: System packages
+        if: steps.pick.outputs.file != ''
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-core
+      - uses: actions/setup-python@v5
+        if: steps.pick.outputs.file != ''
+        with: { python-version: "3.11", cache: pip }
+      - name: Python packages
+        if: steps.pick.outputs.file != ''
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r engine/requirements.txt
+      - name: Render and upload
+        if: steps.pick.outputs.file != ''
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          GOOGLE_CLIENT_SECRET_JSON: ${{ secrets.GOOGLE_CLIENT_SECRET_JSON }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          extra=""
+          if [ "${{ github.event.inputs.upload }}" = "no" ]; then extra="--no-upload"; fi
+          python engine/render.py "${{ steps.pick.outputs.file }}" $extra
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.pick.outputs.file != ''
+        with:
+          name: video
+          path: |
+            build/*.mp4
+            build/thumb.jpg
+            build/chapters.txt
+          retention-days: 7
