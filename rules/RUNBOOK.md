@@ -93,6 +93,6 @@ Field rules:
 - Preview-before-upload was ONLY for 11 Dec 2026 (one-time check). From 12 Dec: pushing a script renders AND uploads public automatically, after the senior editor APPROVES the script (standing instruction).
 - Every render also commits preview stills to `previews/YYYY-MM-DD/` for a quick visual check.
 - Manual publish of an already-rendered video: 'Publish approved video' workflow (run ID + script path).
-- Visual queries: generic stock-footage words that Pixabay has (e.g. 'stock market chart', 'us dollar currency money', 'car factory assembly line'); no proper nouns or place names.
+- Footage: every story/intro/outro gets `"visuals": [3 phrases]`, best first. Each phrase = 2-3 generic stock-footage words; the FIRST word is the subject and must be what the viewer should see (e.g. ['dollar money cash','dollar bills money','finance money'], ['gold bars','gold coins','silver coins'], ['european union flag','india flag','flags waving wind']). No people's names or place names except big skylines/flags. The engine only accepts a clip whose tags contain the subject word plus at least one more query word, and blocks nature/animal/crypto/etc clips. If nothing matches, the story gets a plain branded background (no unrelated footage). Check previews/YYYY-MM-DD/footage.txt after each render and fix any wrong clip.
 - Captions: every spoken sentence is shown as a bullet point and highlighted while it is read (automatic).
 - Background audio: voice only, no music.
