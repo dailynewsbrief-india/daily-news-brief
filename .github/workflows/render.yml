@@ -1,4 +1,4 @@
-name: Build daily video (preview first, upload after approval)
+name: Build and upload daily video
 on:
   push:
     paths: ["scripts/*.json"]
@@ -8,8 +8,8 @@ on:
         description: "Script file, e.g. scripts/2026-12-11.json"
         required: true
       upload:
-        description: "Upload to YouTube now? (no = preview only, yes, unlisted)"
-        default: "no"
+        description: "Upload to YouTube now? (yes, no = preview only, unlisted)"
+        default: "yes"
       limit:
         description: "Only first N segments (quick preview); blank = full video"
         default: ""
@@ -46,9 +46,8 @@ jobs:
           GOOGLE_CLIENT_SECRET_JSON: ${{ secrets.GOOGLE_CLIENT_SECRET_JSON }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          extra="--no-upload"
-          if [ "${{ github.event.inputs.upload }}" = "yes" ]; then extra=""; fi
-          if [ "${{ github.event.inputs.upload }}" = "unlisted" ]; then extra=""; fi
+          extra=""
+          if [ "${{ github.event.inputs.upload }}" = "no" ]; then extra="--no-upload"; fi
           if [ -n "${{ github.event.inputs.limit }}" ]; then extra="$extra --limit ${{ github.event.inputs.limit }}"; fi
           if [ "${{ github.event.inputs.upload }}" = "unlisted" ]; then export DNB_PRIVACY=unlisted; fi
           python engine/render.py "${{ steps.pick.outputs.file }}" $extra
