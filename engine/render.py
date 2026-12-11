@@ -119,7 +119,13 @@ BLOCK = {"bird", "pigeon", "animal", "wildlife", "nature", "flower", "insect", "
          "explosion", "halloween", "skull", "zombie", "space", "planet", "galaxy", "star", "moon", "kid", "child",
          "baby", "girl", "boy", "model", "fashion", "dance", "party", "beer", "drink", "cocktail", "sexy", "bikini",
          "bitcoin", "cryptocurrency", "crypto", "brexit", "iceberg", "arctic", "glacier", "ice", "toy", "game", "cartoon",
-         "euro", "vietnam", "sicily", "italy", "glove", "gloves"}
+         "euro", "vietnam", "sicily", "italy", "glove", "gloves",
+         # foreign places: an Indian story must not show another country's streets, flags or money
+         "spain", "spanish", "pakistan", "pakistani", "dubai", "sheikh", "china", "chinese", "thailand", "bangkok",
+         "france", "paris", "germany", "berlin", "russia", "moscow", "turkey", "istanbul", "mexico", "brazil",
+         "japan", "tokyo", "korea", "ukraine", "israel", "iran", "egypt", "morocco", "indonesia", "bangladesh",
+         "nepal", "philippine", "malaysia", "portugal", "greece", "croatia", "netherland", "amsterdam", "poland",
+         "prague", "beijing", "shanghai", "canada", "australia"}
 FOOTAGE_LOG = []
 
 def _norm(w):
@@ -136,7 +142,7 @@ def _search(key, q):
         "key": key, "q": q[:90], "per_page": 60, "safesearch": "true", "video_type": "film"}, timeout=30)
     return r.json().get("hits", [])
 
-def _pick(hits, qwords, subject):
+def _pick(hits, qwords, subject, india=False):
     need = 2 if len(qwords) >= 2 else 1   # every tag match must cover most of the query, not one loose word
     best = []
     for h in hits:
@@ -148,6 +154,8 @@ def _pick(hits, qwords, subject):
         top = _words(" ".join(tl[:12]))
         hit = len(top & qwords)
         if subject not in main or hit < need or (tags & (BLOCK - qwords)):
+            continue
+        if india and not ({"india", "indian"} & {w.lower() for w in re.findall(r"[a-zA-Z]+", " ".join(tl))}):
             continue
         best.append((hit, h.get("downloads", 0), h))
     best.sort(key=lambda x: (-x[0], -x[1]))
@@ -163,7 +171,7 @@ def footage(queries, seed, workdir, label=""):
     for q in queries:
         try:
             subject = next((_norm(w) for w in re.findall(r"[a-zA-Z]+", q) if w.lower() not in STOP and len(w) > 2), "")
-            cands = _pick(_search(key, q), _words(q), subject)
+            cands = _pick(_search(key, q), _words(q), subject, "india" in q.lower())
         except Exception as e:
             print("footage error:", q, e); continue
         if not cands:
