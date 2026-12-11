@@ -110,67 +110,60 @@ def tts(text, path, stub=False, speed=1.0, voice=None):
 
 # ---------------------------------------------------------------- footage
 _used = set()
-STOP = {"the", "a", "of", "and", "in", "on", "at", "for", "to", "with", "india", "indian", "us", "usa", "building"}
-BLOCK = {"bird", "birds", "pigeon", "pigeons", "animal", "animals", "wildlife", "nature", "flower", "flowers", "insect",
-         "butterfly", "bee", "dog", "cat", "horse", "cow", "duck", "fish", "forest", "tree", "trees", "beach", "ocean",
-         "waves", "mountain", "mountains", "waterfall", "snow", "sunset", "sunrise", "clouds", "garden", "leaf", "leaves",
-         "grass", "river", "lake", "park", "rain", "christmas", "love", "wedding", "fireworks", "jellyfish", "squirrel",
-         "fantasy", "abstract", "particles", "smoke", "fire", "candle", "religion", "church", "temple", "statue"}
-SAFE = {  # generic, always-relevant business footage per section (used when the story query finds nothing good)
-    "markets": ["stock market chart", "stock trading screen", "financial chart"],
-    "banking": ["bank money", "counting money", "credit card payment"],
-    "economy": ["city traffic", "currency money", "cargo port"],
-    "global": ["city skyline night", "stock market chart", "globe world map"],
-    "geopolitics": ["flags", "cargo containers", "city skyline"],
-    "political": ["government building", "parliament", "office documents"],
-    "corporate": ["business meeting", "office building", "office work"],
-    "default": ["business office", "stock market chart", "city skyline"],
-}
+STOP = {"the", "and", "for", "with", "india", "indian", "usa", "building", "close", "view", "people", "person"}
+BLOCK = {"bird", "pigeon", "animal", "wildlife", "nature", "flower", "insect", "butterfly", "bee", "dog", "cat",
+         "horse", "cow", "duck", "fish", "forest", "tree", "beach", "ocean", "wave", "mountain", "waterfall", "snow",
+         "sunset", "sunrise", "cloud", "garden", "leaf", "leaves", "grass", "river", "lake", "park", "rain", "christmas",
+         "love", "wedding", "firework", "jellyfish", "squirrel", "fantasy", "abstract", "particle", "smoke", "fire",
+         "candle", "religion", "church", "temple", "statue", "protest", "war", "soldier", "army", "gun", "weapon",
+         "explosion", "halloween", "skull", "zombie", "space", "planet", "galaxy", "star", "moon", "kid", "child",
+         "baby", "girl", "boy", "model", "fashion", "dance", "party", "beer", "drink", "cocktail", "sexy", "bikini"}
+FOOTAGE_LOG = []
+
+def _norm(w):
+    w = w.lower()
+    if len(w) > 4 and w.endswith("ies"): return w[:-3] + "y"
+    if len(w) > 3 and w.endswith("s") and not w.endswith("ss"): return w[:-1]
+    return w
 
 def _words(t):
-    return {w for w in re.findall(r"[a-z]+", (t or "").lower()) if w not in STOP and len(w) > 2}
+    return {_norm(w) for w in re.findall(r"[a-zA-Z]+", t or "") if w.lower() not in STOP and len(w) > 2}
 
 def _search(key, q):
     r = requests.get("https://pixabay.com/api/videos/", params={
-        "key": key, "q": q[:90], "per_page": 50, "safesearch": "true", "video_type": "film"}, timeout=30)
+        "key": key, "q": q[:90], "per_page": 60, "safesearch": "true", "video_type": "film"}, timeout=30)
     return r.json().get("hits", [])
 
-def _pick(hits, qwords, strict):
+def _pick(hits, qwords):
+    need = 2 if len(qwords) >= 2 else 1   # every tag match must cover most of the query, not one loose word
     best = []
     for h in hits:
         if h["id"] in _used or h.get("duration", 0) < 6:
             continue
         tags = _words(h.get("tags", "").replace(",", " "))
         hit = len(tags & qwords)
-        if tags & (BLOCK - qwords) and hit < 2:
-            continue
-        if hit < (1 if strict else 0):
+        if hit < need or (tags & (BLOCK - qwords)):
             continue
         best.append((hit, h.get("downloads", 0), h))
     best.sort(key=lambda x: (-x[0], -x[1]))
     return [b[2] for b in best[:6]]
 
-def footage(query, seed, workdir, section=""):
+def footage(queries, seed, workdir, label=""):
+    """queries: list of search phrases for THIS story (best first). Returns None if nothing clearly relevant;
+    the segment then uses a plain branded background instead of unrelated footage."""
     key = os.environ.get("PIXABAY_KEY")
-    if not key:
-        return None
-    sec = next((k for k in SAFE if k in (section or "").lower()), "default")
-    tries = [(query, True)] if query else []
-    words = (query or "").split()
-    if len(words) > 2:
-        tries.append((" ".join(words[:2]), True))
-        tries.append((" ".join(words[-2:]), True))
-    tries += [(q, True) for q in SAFE[sec]] + [(q, True) for q in SAFE["default"]]
+    if not key or not queries:
+        FOOTAGE_LOG.append(f"{label} | NONE (no query)"); return None
     rnd = random.Random(seed)
-    for q, strict in tries:
+    for q in queries:
         try:
-            cands = _pick(_search(key, q), _words(q), strict)
+            cands = _pick(_search(key, q), _words(q))
         except Exception as e:
             print("footage error:", q, e); continue
         if not cands:
             continue
         h = rnd.choice(cands[:3]); _used.add(h["id"])
-        print(f"footage: '{query}' -> '{q}' tags=[{h.get('tags','')}]")
+        FOOTAGE_LOG.append(f"{label} | '{q}' | tags: {h.get('tags','')} | https://pixabay.com/videos/id-{h['id']}/")
         v = h["videos"].get("large") or h["videos"].get("medium")
         if not v or not v.get("url"):
             v = h["videos"]["medium"]
@@ -184,6 +177,7 @@ def footage(query, seed, workdir, section=""):
             return p
         except Exception as e:
             print("download error:", e)
+    FOOTAGE_LOG.append(f"{label} | NONE (nothing relevant for {queries})")
     return None
 
 def gradient_bg(color, path):
@@ -202,7 +196,7 @@ def chrome(d, date_txt):
 
 def title_card(title, sub, date_txt, color, path, big=True):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, W, H], fill=(6, 10, 20, 150)); chrome(d, date_txt)
+    d.rectangle([0, 0, W, H], fill=(6, 10, 20, 200)); chrome(d, date_txt)
     f = font(92 if big else 76)
     lines = wrap(d, title, f, W - 300)[:3]
     y = H // 2 - len(lines) * 55 - 30
@@ -240,9 +234,16 @@ def markets_card(seg, date_txt, path):
         if not chg: c = (150, 155, 170)
         d.rounded_rectangle([x, y, x + cw, y + ch], 20, fill=(255, 255, 255, 22)); d.rectangle([x, y, x + cw, y + 8], fill=c + (255,))
         d.text((x + 28, y + 30), str(it.get("label", "")), font=font(30, False), fill=(200, 205, 215))
-        d.text((x + 28, y + 82), str(it.get("value", "")), font=font(54), fill="white")
+        val, vs = str(it.get("value", "")), 54
+        while vs > 30 and d.textlength(val, font=font(vs)) > cw - 56: vs -= 2
+        d.text((x + 28, y + 82 + (54 - vs) // 2), val, font=font(vs), fill="white")
         if chg:
-            d.text((x + 28, y + 160), ("▲ " if up else "▼ ") + chg, font=font(36), fill=c)
+            ax, ay = x + 28, y + 172
+            if up:
+                d.polygon([(ax, ay + 22), (ax + 26, ay + 22), (ax + 13, ay)], fill=c)
+            else:
+                d.polygon([(ax, ay), (ax + 26, ay), (ax + 13, ay + 22)], fill=c)
+            d.text((x + 66, y + 160), chg, font=font(36), fill=c)
     img.save(path)
 
 
@@ -267,7 +268,7 @@ def fit_lines(d, text, size, width, max_lines, bold):
 def left_shade(img):
     sh = Image.new("L", (W, 1))
     for x in range(W):
-        a = 235 if x < 1150 else max(0, int(235 - (x - 1150) * 0.45))
+        a = 238 if x < 1220 else max(120, int(238 - (x - 1220) * 0.3))
         sh.putpixel((x, 0), a)
     sh = sh.resize((W, H))
     black = Image.new("RGBA", (W, H), (6, 10, 20, 0)); black.putalpha(sh)
@@ -290,7 +291,7 @@ def story_frame(seg, sents, k, date_txt, n_total, path):
         if active:
             f, lines, sz = fit_lines(d, sents[i], 40, bw - 40, 4, True)
         else:
-            f, lines, sz = fit_lines(d, sents[i], 31, bw - 40, 2, False)
+            f = font(30, False); lines = wrap(d, sents[i], f, bw - 40)
             if len(lines) > 2:
                 lines = lines[:2]; lines[1] = lines[1].rstrip(" ,.;") + "…"
         return f, lines, int(f.size * 1.3) * len(lines) + (34 if active else 22)
@@ -310,8 +311,10 @@ def story_frame(seg, sents, k, date_txt, n_total, path):
         f, lines, h = lay(i, i == k)
         lh = int(f.size * 1.3)
         if i == k:
-            d.rounded_rectangle([bx - 30, y - 8, bx + bw, y + h - 22], 16, fill=(255, 255, 255, 34))
-            d.rectangle([bx - 30, y - 8, bx - 22, y + h - 22], fill=col + (255,))
+            box = Image.new("RGBA", (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(box)
+            bd.rounded_rectangle([bx - 30, y - 10, bx + bw, y + h - 20], 16, fill=(18, 26, 44, 250))
+            bd.rectangle([bx - 30, y - 10, bx - 20, y + h - 20], fill=col + (255,))
+            img.alpha_composite(box); d = ImageDraw.Draw(img)
             colr = (255, 255, 255)
         else:
             colr = (150, 156, 172) if i < k else (120, 126, 142)
@@ -325,13 +328,16 @@ def story_frame(seg, sents, k, date_txt, n_total, path):
     for nm in nums:
         f, lines, _ = fit_lines(d, nm, 32, 500, 2, True)
         hh = 40 + int(f.size * 1.25) * len(lines)
-        d.rounded_rectangle([1300, yn, 1840, yn + hh], 18, fill=(8, 12, 22, 215)); d.rectangle([1300, yn, 1310, yn + hh], fill=col + (255,))
+        d.rounded_rectangle([1300, yn, 1840, yn + hh], 18, fill=(12, 18, 32, 245)); d.rectangle([1300, yn, 1310, yn + hh], fill=col + (255,))
         ty = yn + 20
         for ln in lines:
             d.text((1332, ty), ln, font=f, fill="white"); ty += int(f.size * 1.25)
         yn += hh + 18
     src = "Source: " + seg["source"] if seg.get("source") else ""
-    d.text((W - 80 - d.textlength(src, font=font(22, False)), H - 60), src, font=font(22, False), fill=(185, 190, 205))
+    if src:
+        tw = d.textlength(src, font=font(22, False))
+        d.rounded_rectangle([W - 100 - tw, H - 68, W - 60, H - 28], 10, fill=(10, 14, 26, 235))
+        d.text((W - 80 - tw, H - 62), src, font=font(22, False), fill=(200, 205, 218))
     img.save(path)
 
 def caption_bar(base_png, text, path):
@@ -339,7 +345,7 @@ def caption_bar(base_png, text, path):
     f, lines, _ = fit_lines(d, text, 38, W - 320, 3, True)
     lh = int(f.size * 1.3); hh = lh * len(lines) + 44
     y0 = H - 60 - hh
-    d.rounded_rectangle([120, y0, W - 120, H - 60], 18, fill=(6, 10, 20, 225))
+    d.rounded_rectangle([120, y0, W - 120, H - 60], 18, fill=(10, 14, 26, 248))
     d.rectangle([120, y0, 130, H - 60], fill=(230, 80, 40, 255))
     y = y0 + 22
     for ln in lines:
@@ -416,10 +422,13 @@ def render_segment(i, seg, ctx):
     rows.append(f"file '{frames[-1].resolve()}'")
     lst.write_text("\n".join(rows) + "\n")
     ctx["timeline"].append((i, typ, sd))
-    bg = footage(seg.get("visual") or "", seed, wd, seg.get("section", "")) if typ not in ("markets", "disclaimer") else None
+    qs = seg.get("visuals") or ([seg["visual"]] if seg.get("visual") else [])
+    if typ == "intro" and not qs: qs = ["mumbai skyline", "stock market chart"]
+    bg = footage(qs, seed, wd, f"{i:02d} {typ} {seg.get('headline') or seg.get('on_screen') or ''}"[:90]) \
+        if typ in ("story", "intro", "outro") else None
     out = wd / f"s{i:03d}.mp4"
     zoom = "scale=2112:1188,crop=1920:1080:'(in_w-out_w)/2+sin(t/5)*60':'(in_h-out_h)/2'"
-    darken = "eq=brightness=-0.05:saturation=0.9"
+    darken = "eq=brightness=-0.12:saturation=0.75:contrast=0.95"
     if bg:
         inputs = ["-stream_loop", "-1", "-i", str(bg)]
         vf = f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},{zoom},{darken},fps={FPS}[b]"
@@ -521,16 +530,25 @@ def main():
     if chapters: chapters[0] = "0:00 " + chapters[0].split(" ", 1)[1]
     total = duration(final); print(f"FINAL {final} {total/60:.1f} min")
     thumb = OUT / "thumb.jpg"; thumbnail(data, thumb)
-    # preview stills for approval: mid-way through a few sentences of the first stories + intro + markets
+    # review material: one still per segment (mid second sentence), contact sheets, footage log
     pv = OUT / "previews"; pv.mkdir(exist_ok=True); t0, shots = 0.0, []
     for (i, typ, sd), dd in zip(ctx["timeline"], durs):
-        if typ in ("intro", "markets") or (typ == "story" and len([x for x in shots if x[1] == "story"]) < 6):
-            k = min(1, len(sd) - 1) if typ != "story" else (len(shots) % max(1, len(sd)))
-            shots.append((t0 + sum(sd[:k]) + sd[k] / 2, typ))
+        if typ != "transition":
+            k = min(1, len(sd) - 1)
+            shots.append((t0 + sum(sd[:k]) + sd[k] * 0.6, f"{i:02d}_{typ}"))
         t0 += dd
-    for n, (ts, typ) in enumerate(shots):
-        run(["ffmpeg", "-y", "-ss", f"{ts:.2f}", "-i", str(final), "-frames:v", "1", "-vf", "scale=1280:-2", "-q:v", "3",
-             str(pv / f"{n+1:02d}_{typ}.jpg")])
+    stills = []
+    for ts, name in shots:
+        p = pv / f"{name}.jpg"
+        run(["ffmpeg", "-y", "-ss", f"{ts:.2f}", "-i", str(final), "-frames:v", "1", "-vf", "scale=1280:-2", "-q:v", "3", str(p)])
+        stills.append(p)
+    for n in range(0, len(stills), 12):
+        sheet = Image.new("RGB", (1920, 1440), (0, 0, 0))
+        for j, p in enumerate(stills[n:n + 12]):
+            im = Image.open(p).resize((640, 360))
+            sheet.paste(im, ((j % 3) * 640, (j // 3) * 360))
+        sheet.save(pv / f"sheet_{n // 12 + 1}.jpg", quality=85)
+    (pv / "footage.txt").write_text("\n".join(FOOTAGE_LOG) + "\n")
     (OUT / "chapters.txt").write_text("\n".join(chapters))
     if "--no-upload" not in args and os.environ.get("YT_REFRESH_TOKEN"):
         upload(final, thumb, data, chapters)
