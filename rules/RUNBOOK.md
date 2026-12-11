@@ -89,10 +89,10 @@ Field rules:
 - Channel name is now **India Money Decoded** (handle still @DailyNewsBriefIndia unless changed).
 - In every script: intro says "This is India Money Decoded for <day>..."; description ends "Subscribe to India Money Decoded for a clear, neutral summary of India's business news every day."
 
-## Preview approval (user instruction, 11 Dec 2026) - replaces auto-publish
-- Pushing a script now renders the video WITHOUT uploading. Preview stills are committed to `previews/YYYY-MM-DD/`.
-- Send the user the preview screenshots (short message, question form). Upload ONLY after the user says to upload.
-- To upload: run the 'Publish approved video' workflow with the render run ID and the script path.
+## Publishing (updated 11 Dec 2026)
+- Preview-before-upload was ONLY for 11 Dec 2026 (one-time check). From 12 Dec: pushing a script renders AND uploads public automatically, after the senior editor APPROVES the script (standing instruction).
+- Every render also commits preview stills to `previews/YYYY-MM-DD/` for a quick visual check.
+- Manual publish of an already-rendered video: 'Publish approved video' workflow (run ID + script path).
 - Visual queries: generic stock-footage words that Pixabay has (e.g. 'stock market chart', 'us dollar currency money', 'car factory assembly line'); no proper nouns or place names.
 - Captions: every spoken sentence is shown as a bullet point and highlighted while it is read (automatic).
 - Background audio: voice only, no music.
