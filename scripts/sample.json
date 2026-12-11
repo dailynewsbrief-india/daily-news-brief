@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "date_label": "Friday, 11 December 2026",
+  "title": "TEST - Daily News Brief engine check",
+  "description": "Engine test video. Not a real bulletin.",
+  "thumbnail_text": "Engine test: markets, RBI and global cues",
+  "tags": ["Daily News Brief", "test"],
+  "segments": [
+    {"type": "intro", "on_screen": "Today's top business stories", "sub": "Markets · Corporate India · Economy · Global",
+     "script": "Good morning. This is the Daily News Brief for Friday, the eleventh of December. This is a short engine test of our new automated video system.", "visual": "mumbai skyline morning"},
+    {"type": "story", "rank": 1, "section": "Markets & Money", "headline": "Test story: Nifty edges higher on bank gains",
+     "on_screen": "Sample on-screen key line for testing", "key_numbers": ["₹25,000 crore", "+0.6%", "6.5% GDP"],
+     "script": "This is a sample story used only to test the voice, the graphics and the footage. Numbers like twenty five thousand crore rupees and zero point six percent appear on screen.",
+     "visual": "stock market trading screen", "source": "Test"},
+    {"type": "transition", "section": "Corporate India", "script": "Now, to corporate India."},
+    {"type": "story", "rank": 2, "section": "Corporate & Business", "headline": "Test story two with a longer headline here",
+     "on_screen": "Second layout check", "key_numbers": ["$85 per barrel", "12% revenue growth"],
+     "script": "A second sample story checks that a different layout appears and that the footage changes between stories.",
+     "visual": "factory manufacturing india", "source": "Test"},
+    {"type": "story", "rank": 3, "section": "Global Markets", "headline": "Test story three",
+     "on_screen": "Third layout check", "key_numbers": ["7.25% yield"],
+     "script": "A third sample story completes the layout rotation test.", "visual": "world map finance", "source": "Test"},
+    {"type": "markets", "as_of": "Sample data, not real", "items": [
+      {"label": "Nifty 50", "value": "24,850", "change": "+0.6%"}, {"label": "Sensex", "value": "81,900", "change": "+0.5%"},
+      {"label": "USD/INR", "value": "85.10", "change": "-0.1%"}, {"label": "Brent", "value": "$74.2", "change": "-1.2%"}],
+     "script": "Here is a sample markets snapshot to check the chart card."},
+    {"type": "outro", "on_screen": "That's the brief for today", "script": "That was an engine test. This video is for information only and is not investment advice."}
+  ]
+}
