@@ -8,7 +8,7 @@ on:
         description: "Script file, e.g. scripts/2026-12-11.json"
         required: true
       upload:
-        description: "Upload to YouTube now? (yes, no = preview only, unlisted)"
+        description: "yes = upload, no = render only, test = fast silent visual test, unlisted"
         default: "yes"
       limit:
         description: "Only first N segments (quick preview); blank = full video"
@@ -48,6 +48,7 @@ jobs:
         run: |
           extra=""
           if [ "${{ github.event.inputs.upload }}" = "no" ]; then extra="--no-upload"; fi
+          if [ "${{ github.event.inputs.upload }}" = "test" ]; then extra="--no-upload --stub-tts"; fi
           if [ -n "${{ github.event.inputs.limit }}" ]; then extra="$extra --limit ${{ github.event.inputs.limit }}"; fi
           if [ "${{ github.event.inputs.upload }}" = "unlisted" ]; then export DNB_PRIVACY=unlisted; fi
           python engine/render.py "${{ steps.pick.outputs.file }}" $extra
@@ -55,7 +56,7 @@ jobs:
         if: steps.pick.outputs.file != ''
         run: |
           d=previews/$(basename "${{ steps.pick.outputs.file }}" .json)
-          rm -rf "$d"; mkdir -p "$d"; cp build/previews/*.jpg "$d"/; cp build/thumb.jpg "$d"/00_thumbnail.jpg
+          rm -rf "$d"; mkdir -p "$d"; cp build/previews/* "$d"/; cp build/thumb.jpg "$d"/00_thumbnail.jpg
           git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
           git add previews; git commit -m "Preview stills $d (run ${{ github.run_id }})" || true
           git pull --rebase -q && git push
@@ -67,5 +68,5 @@ jobs:
             build/*.mp4
             build/thumb.jpg
             build/chapters.txt
-            build/previews/*.jpg
+            build/previews/*
           retention-days: 7
