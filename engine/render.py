@@ -23,6 +23,20 @@ SECTION_COLORS = {
     "banking": (20, 150, 200), "default": (230, 80, 40),
 }
 
+# Fixed opening disclaimer, added to every video automatically.
+DISCLAIMER = {
+    "type": "disclaimer",
+    "script": ("Before we begin: this video summarises news reports for information only. "
+               "It is not investment advice and not a recommendation to buy or sell any stock. "
+               "Some reports may be early, unconfirmed or based on sources, so please verify before you act."),
+}
+DISCLAIMER_LINES = [
+    "For information only. Not investment advice.",
+    "No buy, sell or hold recommendation on any stock.",
+    "Some news may be early, unconfirmed or based on sources.",
+    "Please verify before you act.",
+]
+
 # ---------------------------------------------------------------- fonts
 def font(size, bold=True):
     cands = [
@@ -200,6 +214,17 @@ def title_card(title, sub, date_txt, color, path, big=True):
             d.text((200, y + 20), ln, font=font(38, False), fill=(210, 215, 225)); y += 50
     img.save(path)
 
+def disclaimer_card(date_txt, path):
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W, H], fill=(6, 10, 20, 225)); chrome(d, date_txt)
+    col = (235, 150, 20)
+    d.rectangle([150, 250, 166, 800], fill=col + (255,))
+    d.text((200, 250), "DISCLAIMER", font=font(84), fill=col)
+    y = 400
+    for ln in DISCLAIMER_LINES:
+        d.text((200, y), ln, font=font(46, False), fill="white"); y += 95
+    img.save(path)
+
 def markets_card(seg, date_txt, path):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
     d.rectangle([0, 0, W, H], fill=(6, 10, 20, 200)); chrome(d, date_txt)
@@ -235,13 +260,15 @@ def render_segment(i, seg, ctx):
         story_overlay(seg, layout, date_txt, ctx["n_stories"], ov)
     elif typ == "markets":
         markets_card(seg, date_txt, ov)
+    elif typ == "disclaimer":
+        disclaimer_card(date_txt, ov)
     elif typ == "intro":
         title_card(seg.get("on_screen") or "Today's top 30 business stories", seg.get("sub", ""), date_txt, (230, 80, 40), ov)
     elif typ == "outro":
         title_card(seg.get("on_screen") or "Thanks for watching", "Information only. Not investment advice.", date_txt, (230, 80, 40), ov, big=False)
     else:  # transition / section opener
         title_card(seg.get("section") or seg.get("on_screen", ""), seg.get("on_screen") if seg.get("section") else "", date_txt, col, ov, big=False)
-    bg = footage(seg.get("visual") or seg.get("section") or "business", seed, wd) if typ != "markets" else None
+    bg = footage(seg.get("visual") or seg.get("section") or "business", seed, wd) if typ not in ("markets", "disclaimer") else None
     out = wd / f"s{i:03d}.mp4"
     zoom = "scale=2112:1188,crop=1920:1080:'(in_w-out_w)/2+sin(t/5)*60':'(in_h-out_h)/2'"
     darken = "eq=brightness=-0.08:saturation=0.85"
@@ -316,7 +343,7 @@ def main():
     data = json.loads(Path(args[0]).read_text(encoding="utf-8"))
     stub = "--stub-tts" in args
     work = OUT / "work"; work.mkdir(parents=True, exist_ok=True)
-    segs = data["segments"]
+    segs = [DISCLAIMER] + [s for s in data["segments"] if s.get("type") != "disclaimer"]
     if "--limit" in args: segs = segs[: int(args[args.index("--limit") + 1])]
     ctx = {"work": work, "date": data["date"], "date_txt": data.get("date_label", data["date"]), "stub": stub,
            "n_stories": sum(1 for s in segs if s.get("type", "story") == "story"), "last_layout": -1}
@@ -329,7 +356,7 @@ def main():
     # chapters from real durations
     chapters, t = [], 0.0
     for s, dd in zip(segs, durs):
-        label = {"intro": "Intro", "markets": "Markets snapshot", "outro": "Wrap-up"}.get(s.get("type"))
+        label = {"disclaimer": "Disclaimer", "intro": "Intro", "markets": "Markets snapshot", "outro": "Wrap-up"}.get(s.get("type"))
         if s.get("type", "story") == "story":
             label = s.get("headline", "")
         if s.get("type") == "transition":
