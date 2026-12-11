@@ -1,0 +1,35 @@
+name: Check secrets
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install requests
+      - name: Test secrets (prints OK/FAIL only)
+        env:
+          GOOGLE_CLIENT_SECRET_JSON: ${{ secrets.GOOGLE_CLIENT_SECRET_JSON }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        shell: python
+        run: |
+          import json, os, requests, sys
+          bad = 0
+          try:
+              cs = json.loads(os.environ["GOOGLE_CLIENT_SECRET_JSON"]); cs = cs.get("web") or cs.get("installed")
+              assert cs["client_id"] and cs["client_secret"]
+              print("GOOGLE_CLIENT_SECRET_JSON: OK")
+          except Exception as e:
+              print("GOOGLE_CLIENT_SECRET_JSON: FAIL -", type(e).__name__); bad += 1; cs = None
+          r = requests.get("https://pixabay.com/api/videos/", params={"key": os.environ.get("PIXABAY_KEY", ""), "q": "city"}, timeout=30)
+          ok = r.status_code == 200 and "hits" in r.text
+          print("PIXABAY_KEY:", "OK" if ok else f"FAIL - HTTP {r.status_code}"); bad += not ok
+          if cs:
+              r = requests.post(cs["token_uri"], data={"client_id": cs["client_id"], "client_secret": cs["client_secret"],
+                                "refresh_token": os.environ.get("YT_REFRESH_TOKEN", ""), "grant_type": "refresh_token"}, timeout=30)
+              ok = r.status_code == 200 and "access_token" in r.text
+              print("YT_REFRESH_TOKEN:", "OK" if ok else "FAIL - " + r.json().get("error", str(r.status_code))); bad += not ok
+          else:
+              print("YT_REFRESH_TOKEN: not tested (Google JSON failed)"); bad += 1
+          sys.exit(1 if bad else 0)
