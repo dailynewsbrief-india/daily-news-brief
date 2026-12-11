@@ -118,7 +118,8 @@ BLOCK = {"bird", "pigeon", "animal", "wildlife", "nature", "flower", "insect", "
          "candle", "religion", "church", "temple", "statue", "protest", "war", "soldier", "army", "gun", "weapon",
          "explosion", "halloween", "skull", "zombie", "space", "planet", "galaxy", "star", "moon", "kid", "child",
          "baby", "girl", "boy", "model", "fashion", "dance", "party", "beer", "drink", "cocktail", "sexy", "bikini",
-         "bitcoin", "cryptocurrency", "crypto", "brexit", "iceberg", "arctic", "glacier", "ice", "toy", "game", "cartoon"}
+         "bitcoin", "cryptocurrency", "crypto", "brexit", "iceberg", "arctic", "glacier", "ice", "toy", "game", "cartoon",
+         "euro", "vietnam", "sicily", "italy", "glove", "gloves"}
 FOOTAGE_LOG = []
 
 def _norm(w):
@@ -141,9 +142,12 @@ def _pick(hits, qwords, subject):
     for h in hits:
         if h["id"] in _used or h.get("duration", 0) < 6:
             continue
-        tags = _words(h.get("tags", "").replace(",", " "))
-        hit = len(tags & qwords)
-        if subject not in tags or hit < need or (tags & (BLOCK - qwords)):
+        tl = [t.strip() for t in h.get("tags", "").split(",") if t.strip()]
+        tags = _words(" ".join(tl))                  # all tags: used for blocking
+        main = _words(" ".join(tl[:6]))              # first tags = what the clip is really about
+        top = _words(" ".join(tl[:12]))
+        hit = len(top & qwords)
+        if subject not in main or hit < need or (tags & (BLOCK - qwords)):
             continue
         best.append((hit, h.get("downloads", 0), h))
     best.sort(key=lambda x: (-x[0], -x[1]))
