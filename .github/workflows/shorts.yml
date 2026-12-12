@@ -1,5 +1,8 @@
 name: Build and upload shorts
 on:
+  workflow_run:
+    workflows: ["Build and upload daily video"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       script:
@@ -19,6 +22,7 @@ permissions: { contents: read, actions: read }
 jobs:
   shorts:
     runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
@@ -43,7 +47,9 @@ jobs:
         run: |
           extra=""
           if [ "${{ github.event.inputs.upload }}" = "no" ]; then extra="--no-upload"; fi
-          python engine/shorts.py "${{ github.event.inputs.script }}" --ranks "${{ github.event.inputs.ranks }}" --privacy "${{ github.event.inputs.privacy }}" $extra
+          script="${{ github.event.inputs.script }}"; ranks="${{ github.event.inputs.ranks }}"; privacy="${{ github.event.inputs.privacy }}"
+          if [ -z "$script" ]; then script=$(ls scripts/*.json | sort | tail -1); ranks="all"; privacy="public"; fi
+          python engine/shorts.py "$script" --ranks "$ranks" --privacy "$privacy" $extra
       - uses: actions/upload-artifact@v4
         if: always()
         with:
