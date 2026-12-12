@@ -15,13 +15,20 @@ on:
         description: "yes = upload, no = build only"
         default: "yes"
 concurrency: { group: shorts, cancel-in-progress: false }
-permissions: { contents: read }
+permissions: { contents: read, actions: read }
 jobs:
   shorts:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+      - name: Wait for the main video upload and the daily YouTube quota reset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          while [ "$(gh run list --repo ${{ github.repository }} --workflow render.yml --json status --jq '[.[]|select(.status=="in_progress" or .status=="queued")]|length')" != "0" ]; do echo waiting for render; sleep 60; done
+          now=$(date -u +%s); target=$(date -u -d 'today 08:05' +%s)
+          if [ $now -lt $target ]; then echo waiting for quota reset; sleep $((target-now)); fi
       - name: System packages
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-core
       - uses: actions/setup-python@v5
