@@ -1,0 +1,49 @@
+name: Build and upload shorts
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script file, e.g. scripts/2026-12-12.json"
+        required: true
+      ranks:
+        description: "Story ranks to make, e.g. 3 or 3,5,9 or all"
+        default: "3"
+      privacy:
+        description: "private (test), unlisted or public"
+        default: "private"
+      upload:
+        description: "yes = upload, no = build only"
+        default: "yes"
+concurrency: { group: shorts, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-core
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - name: Python packages
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r engine/requirements.txt
+      - name: Build and upload shorts
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          GOOGLE_CLIENT_SECRET_JSON: ${{ secrets.GOOGLE_CLIENT_SECRET_JSON }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          extra=""
+          if [ "${{ github.event.inputs.upload }}" = "no" ]; then extra="--no-upload"; fi
+          python engine/shorts.py "${{ github.event.inputs.script }}" --ranks "${{ github.event.inputs.ranks }}" --privacy "${{ github.event.inputs.privacy }}" $extra
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shorts
+          path: |
+            build_shorts/*.mp4
+            build_shorts/footage.txt
+          retention-days: 7
