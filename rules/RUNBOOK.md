@@ -97,3 +97,15 @@ Field rules:
 - Footage engine rules (11 Dec 2026): the subject word must be in the clip's first 6 tags (what the clip is really about); clips showing foreign places, flags or money (Spain, Pakistan, Dubai, euro, etc.) are blocked; a phrase containing "india" only accepts clips tagged India. Write Indian phrases where it matters (e.g. "india flag", "indian rupee notes").
 - Captions: every spoken sentence is shown as a bullet point and highlighted while it is read (automatic).
 - Background audio: voice only, no music.
+
+
+## Update from 13-14 Dec 2026 (supersedes older story length and tone rules)
+
+- Audience: Indian viewers good with English but not hard words. Use simple English in videos and shorts.
+- Pick the top 30 stories on importance alone. Never pick stories because they are related.
+- Each story is a mini story of about 6 lines (about 65-95 words, about 30 seconds): line 1 sets the premise or what happened, middle lines build (why it matters, impact on companies, positive or negative, with one simple number example), last line concludes or says what to watch. Impact wording: could help / looks negative for. Never buy or sell advice.
+- Strong hook: line 1 must start with the key fact, number or question, so viewers stay past the first 5 seconds. No slow warm-up.
+- Titles: curiosity-driven but honest, under 70 characters. Shorts: the story headline plus | India Money Decoded.
+- Each Short description links to the full video (https://youtu.be/VIDEOID) so the Short can point viewers to it.
+- Shorts routine: the engine builds up to 30 shorts; shorts.yml picks the latest dated script (scripts/20*.json). If YouTube returns uploadLimitExceeded, skip the rest of that day (no backlog).
+- Playlists: Daily Top 30 videos (all long videos) and Top stories shorts (all shorts).
