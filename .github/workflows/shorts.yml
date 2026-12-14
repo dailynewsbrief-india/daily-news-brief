@@ -48,7 +48,7 @@ jobs:
           extra=""
           if [ "${{ github.event.inputs.upload }}" = "no" ]; then extra="--no-upload"; fi
           script="${{ github.event.inputs.script }}"; ranks="${{ github.event.inputs.ranks }}"; privacy="${{ github.event.inputs.privacy }}"
-          if [ -z "$script" ]; then script=$(ls scripts/*.json | sort | tail -1); ranks="all"; privacy="public"; fi
+          if [ -z "$script" ]; then script=$(ls scripts/20*.json | sort | tail -1); ranks="all"; privacy="public"; fi
           python engine/shorts.py "$script" --ranks "$ranks" --privacy "$privacy" $extra
       - uses: actions/upload-artifact@v4
         if: always()
