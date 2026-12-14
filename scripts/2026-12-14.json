@@ -1,0 +1,685 @@
+{
+ "date": "2026-12-14",
+ "date_label": "Monday, 14 December 2026",
+ "title": "Budget Tax Change, India-Canada Deal, FD Rates Up | 14 Dec 2026",
+ "description": "India's top 30 business and financial news stories for Monday, 14 December 2026, explained in simple language. We cover the Budget talk of scrapping the long-term capital gains tax on shares, the India-Canada trade deal, the India-US interim trade deal, rising deposit rates after RBI hikes, the week ahead for markets, Maruti's supplier fire, Reliance's Jamnagar fuel exports, and more.\n\nMajor stories: LTCG tax may go | India-Canada trade deal | India-US deal close | FD rates up | Closing auction volumes fall | Eight IPOs this week | SEBI front-running fine | GIFT City safety rules | Gold demand returns | Delhi excise policy | PepsiCo India plans | OYO parent debt plan.\n\nSubscribe to India Money Decoded for a clear, neutral summary of India's business news every day.",
+ "thumbnail_text": "Budget tax change, Canada deal, FD rates",
+ "tags": [
+  "Indian Business News",
+  "Stock Market News",
+  "Budget 2027",
+  "LTCG Tax",
+  "India Canada Trade Deal",
+  "India US Trade Deal",
+  "FD Rates",
+  "RBI Repo Rate",
+  "SEBI News",
+  "IPO News India",
+  "Gold Price India",
+  "Maruti Suzuki",
+  "Reliance Industries",
+  "PepsiCo India",
+  "Business News Today"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "on_screen": "Today's top 30 business stories",
+   "sub": "Budget tax · India-Canada deal · Rates · Week ahead",
+   "script": "This is India Money Decoded for Monday, the fourteenth of December. Today: Budget may scrap the tax on long-term share gains, India and Canada agree a trade deal, and deposit rates rise. Each story takes about thirty seconds. Here are the thirty stories that matter.",
+   "visual": "mumbai skyline morning",
+   "visuals": [
+    "mumbai city skyline",
+    "city skyline night",
+    "stock market chart"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 1,
+   "section": "Financial Markets",
+   "headline": "Budget may scrap long-term share gains tax",
+   "on_screen": "Budget 2027-28 may remove LTCG tax on shares",
+   "key_numbers": [
+    "LTCG now 12.5%",
+    "STCG stays 20%",
+    "Budget on 1 Feb"
+   ],
+   "why": "A possible big change in how share profits are taxed, with options trading taxed more.",
+   "script": "Budget 2027-28 may remove the long-term capital gains tax on shares. Today, yearly gains above 1.25 lakh rupees are taxed at 12.5 percent, and short-term gains at 20 percent. Sources say the short-term tax will stay, but the tax on options trading, called STT, may go up. For example, a long-term investor with a 2 lakh rupee profit could pay nothing, instead of about 9,400 rupees. That could help long-term investors, while it looks negative for heavy options traders. The Budget is on first February, so these are reports and not final decisions.",
+   "visual": "stock market chart",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "stock market chart",
+    "financial chart screen",
+    "stock trading screen"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 2,
+   "section": "Economy & Policy",
+   "headline": "India and Canada agree a trade deal",
+   "on_screen": "India-Canada trade deal agreed in Ottawa",
+   "key_numbers": [
+    "Trade goal C$70 bn by 2030",
+    "India cuts duty on ~84% items",
+    "Apparel duty up to 18% removed"
+   ],
+   "why": "A new trade route for textiles, jewellery and farm inputs.",
+   "script": "India and Canada have agreed a trade deal after talks between Prime Minister Modi and Prime Minister Carney in Ottawa. Both sides want yearly trade to reach 70 billion Canadian dollars by 2030. India offers lower duties on about 84 percent of tariff lines, and Canada opens its market in return. Indian clothing makers could gain, as duties of up to 18 percent on apparel are removed, and jewellery duties of up to 9 percent go too. India will also get duty-free potash for its farms. The deal is concluded but not yet signed. It now goes through legal checks and approvals, and is expected to start in the first half of 2027.",
+   "visual": "world trade shipping",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "container ship port",
+    "world map trade",
+    "business handshake"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 3,
+   "section": "Economy & Policy",
+   "headline": "India-US interim trade deal looks close",
+   "on_screen": "India and US near an interim trade deal",
+   "key_numbers": [
+    "G20 Miami 14-15 Dec",
+    "Canada deal took 9 months"
+   ],
+   "why": "A US deal matters because it could ease the cost of selling to a big market.",
+   "script": "India and the United States are close to an interim trade deal. Commerce Minister Goyal is travelling to Miami for talks. The deal may be announced on the sidelines of the G20 summit there on fourteenth and fifteenth December. A deal could make life easier for Indian exporters who sell to the US. That could help them, but the details are not public yet, so the size of any benefit is unclear. For comparison, the Canada deal took only nine months, so watch for an announcement this week.",
+   "visual": "world map trade",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "world map trade",
+    "business meeting handshake",
+    "container ship port"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 4,
+   "section": "Financial Markets",
+   "headline": "This week: inflation data, crude oil and FII flows",
+   "on_screen": "Week ahead: CPI, WPI, crude and foreign flows",
+   "key_numbers": [
+    "November CPI and WPI due",
+    "ECB and BoJ decisions"
+   ],
+   "why": "These are the things that will move the market this week.",
+   "script": "Markets this week will follow a few big signals. First, India's November retail and wholesale inflation numbers. Second, crude oil prices, which affect the rupee and the cost of fuel. Third, how much money foreign investors put in or take out, along with the rupee's moves. Decisions from the central banks of Europe and Japan could also change global money flows. The RBI has raised rates since October, so a high inflation number could look negative for the market, and a low one could help.",
+   "visual": "stock market chart",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "stock market chart",
+    "financial chart screen",
+    "trading floor screens"
+   ]
+  },
+  {
+   "type": "transition",
+   "section": "Markets & Money",
+   "on_screen": "Rates, IPOs, regulators and gold",
+   "script": "Next, money and markets: deposit rates, IPOs, SEBI and GIFT City rules, bad loans, infrastructure bonds and gold."
+  },
+  {
+   "type": "story",
+   "rank": 5,
+   "section": "Banking & Finance",
+   "headline": "Deposit rates rise after RBI rate hikes",
+   "on_screen": "Shriram, Bajaj Finance raise FD rates",
+   "key_numbers": [
+    "Repo +75 bps since Oct",
+    "Shriram up to 8.25%",
+    "Hike 15-40 bps"
+   ],
+   "why": "Savers get more, borrowers pay more.",
+   "script": "Deposit rates are rising. The RBI has raised its repo rate by 75 basis points, or 0.75 percentage point, since October. Shriram Finance will raise its fixed deposit rates by 15 to 40 basis points from fifteenth December, up to 8.25 percent for three to five years. Bajaj Finance has also raised its rates. For example, 1 lakh rupees at 8.25 percent earns about 8,250 rupees in a year. That looks good for savers, but loans such as home loans also get costlier, which looks negative for borrowers.",
+   "visual": "bank interest rates",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "bank building",
+    "money coins savings",
+    "financial chart screen"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 6,
+   "section": "Financial Markets",
+   "headline": "Closing auction trading volumes fall sharply",
+   "on_screen": "Closing auction volumes fall in first week",
+   "key_numbers": [
+    "NSE Rs 975 cr, down 59%",
+    "BSE Rs 5.57 cr, down 74%",
+    "Window now 10 min"
+   ],
+   "why": "A new market tool is not yet drawing many trades.",
+   "script": "Trading in the new closing auction session has dropped. On Friday, NSE volume was 975 crore rupees, down 59 percent from fourth December. BSE volume was just 5.57 crore rupees, down 74 percent. SEBI has cut the window from 15 minutes to 10, starting at 3.30 pm. The session is meant to help set a fair closing price, which matters to funds that track indices. Fewer trades could mean fewer investors are using it. It is early days, so first week numbers may not tell the full story.",
+   "visual": "stock exchange trading",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "stock exchange building",
+    "stock trading screen",
+    "financial chart screen"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 7,
+   "section": "Financial Markets",
+   "headline": "Eight IPOs open this week",
+   "on_screen": "Eight IPOs this week, including Svatantra Microfin",
+   "key_numbers": [
+    "Svatantra Rs 2,115 cr",
+    "Price band Rs 104-110",
+    "24 IPOs this month"
+   ],
+   "why": "A busy IPO calendar gives investors many new choices, and many risks.",
+   "script": "It is a busy week for new share sales. Eight IPOs are lined up, including Svatantra Microfin, which wants to raise 2,115 crore rupees. Its price band is 104 to 110 rupees, and the issue opens on sixteenth December. At the top price, the company would be valued at about 10,200 crore rupees. Carlsberg India's IPO opens on seventeenth December. This month has seen 24 IPOs, and 119 companies have listed this year. IPOs carry risk, so please read the offer documents with care.",
+   "visual": "stock market chart",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "stock exchange building",
+    "stock trading screen",
+    "financial chart screen"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 8,
+   "section": "Financial Markets",
+   "headline": "SEBI fines broker in front-running case",
+   "on_screen": "SEBI fines broker Rs 45 lakh in front-running case",
+   "key_numbers": [
+    "Broker fined Rs 45 lakh",
+    "Client's agent Rs 5 lakh",
+    "Fined on 7 Dec"
+   ],
+   "why": "It shows how SEBI builds cases from phone and internet records.",
+   "script": "SEBI has fined a broker and a client's representative in a front-running case. Front-running means trading ahead of a big client order. The broker must pay 45 lakh rupees, and the representative 5 lakh rupees. SEBI used phone and internet records that showed regular and close contact between the two. It said the records do not show what was said, but they are circumstantial evidence. It shows regulators can use phone and internet data, so watch for more such orders.",
+   "visual": "stock exchange trading",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "stock exchange building",
+    "legal documents gavel",
+    "stock trading screen"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 9,
+   "section": "Banking & Finance",
+   "headline": "GIFT City proposes tougher safety rules",
+   "on_screen": "IFSCA wants tighter rules for global investing platforms",
+   "key_numbers": [
+    "Two-factor login",
+    "Instant alerts",
+    "Kill switch for clients"
+   ],
+   "why": "More protection for investors after account access cases.",
+   "script": "The regulator at GIFT City, IFSCA, has proposed tougher safety rules for platforms that help clients invest globally. This follows cases of unauthorised access to broker accounts. The draft asks for two-factor login, location limits and device binding. Clients would get instant email and SMS alerts, and a kill switch they can turn on. Platforms and brokers would also be responsible for misleading ads by their referral partners. This could raise costs for these firms, but it protects investors. Final rules will come after feedback.",
+   "visual": "cyber security",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "cyber security lock",
+    "bank building",
+    "financial chart screen"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 10,
+   "section": "Banking & Finance",
+   "headline": "Asset reconstruction firms redeem more receipts",
+   "on_screen": "ARCs redeem Rs 16,866 crore of receipts",
+   "key_numbers": [
+    "Redeemed Rs 16,866 cr, up 20%",
+    "New issue Rs 7,605 cr",
+    "Outstanding Rs 1.23 lakh cr"
+   ],
+   "why": "A sign that bad-loan recoveries are going well, with a warning ahead.",
+   "script": "Asset reconstruction companies, or ARCs, redeemed 16,866 crore rupees of security receipts in the first half of this financial year, up 20 percent. New issues fell to 7,605 crore from 11,108 crore. Outstanding receipts fell by 9,261 crore rupees to 1.23 lakh crore rupees. So ARCs are paying back more than they are taking on. That is a good sign for recoveries. But Moody's warns bad loans could rise over the next 12 to 18 months, which may bring more work and risk for ARCs.",
+   "visual": "bank building",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "bank building",
+    "financial chart screen",
+    "business office"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 11,
+   "section": "Banking & Finance",
+   "headline": "NaBFID plans bond push for infrastructure",
+   "on_screen": "NaBFID: 48 projects picked for credit boost",
+   "key_numbers": [
+    "ADB support $500 mn",
+    "Could enable $2.5 bn bonds",
+    "Swap window ends December"
+   ],
+   "why": "Cheaper long-term money for infrastructure projects.",
+   "script": "NaBFID, the government infrastructure bank, has picked 48 running projects for partial credit enhancement. ADB's 500 million dollar support is expected to help raise 2.5 billion dollars of bonds. NaBFID may also raise up to 3.5 billion dollars under an RBI swap facility that closes at the end of December. It has already raised 1.25 billion dollars. Credit enhancement makes bonds safer for buyers, so projects can borrow more cheaply. It also plans 10,000 to 12,000 crore rupees of local bonds in March.",
+   "visual": "infrastructure construction",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "infrastructure construction",
+    "bank building",
+    "financial chart screen"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 12,
+   "section": "Financial Markets",
+   "headline": "Cheaper gold brings buyers back to jewellers",
+   "on_screen": "Falling gold prices bring buyers back",
+   "key_numbers": [
+    "Gold about Rs 1.28 lakh/10g",
+    "January peak about Rs 1.8 lakh",
+    "Volume up about 20%"
+   ],
+   "why": "Lower prices help demand, but jewellers face margin pressure.",
+   "script": "Falling gold prices are bringing buyers back to jewellery shops, just as wedding season starts. Gold was about 1.28 lakh rupees per 10 grams in Mumbai on Friday, well below the January peak of around 1.8 lakh rupees. One jeweller says prices have fallen 20 to 25 percent, and volumes have risen by about the same. PNG Jewellers expects about 20 percent more volume in October to December. Families are buying heavier bridal and heirloom pieces again. But jewellers face lower stock values and tighter margins, which looks negative for those with unhedged stock.",
+   "visual": "gold jewellery",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "gold jewellery shop",
+    "gold bars",
+    "wedding jewellery"
+   ]
+  },
+  {
+   "type": "transition",
+   "section": "Economy & Policy",
+   "on_screen": "Budget numbers, trade, policy and mining",
+   "script": "Now, the economy and policy: Budget numbers, compliance costs, whisky duty, rare earth magnets and coal."
+  },
+  {
+   "type": "story",
+   "rank": 13,
+   "section": "Economy & Policy",
+   "headline": "Budget may assume faster nominal GDP growth",
+   "on_screen": "FY28 nominal GDP growth seen at 11-11.5%",
+   "key_numbers": [
+    "FY28: 11-11.5%",
+    "This year: 12-12.5%",
+    "FY27 Budget assumed 10%"
+   ],
+   "why": "This number sets how much tax the government can plan to collect.",
+   "script": "The government is planning next year's Budget with nominal GDP growth of 11 to 11.5 percent for FY28. This year's estimate is 12 to 12.5 percent, while the last Budget assumed 10 percent. Nominal GDP is growth before taking out inflation. Higher growth means more tax on paper. For example, an economy of 100 rupees would grow to about 111 rupees. That gives the government some room, but industry body CII says room for extra spending has narrowed. The Budget is on first February.",
+   "visual": "government budget finance",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "government building parliament",
+    "financial chart screen",
+    "business office"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 14,
+   "section": "Economy & Policy",
+   "headline": "Rules now cost listed companies far more",
+   "on_screen": "India Inc compliance cost Rs 97,664 crore",
+   "key_numbers": [
+    "Rs 97,664 cr in 2025-26",
+    "Rs 25,832 cr in 2014",
+    "4,546 listed firms"
+   ],
+   "why": "Small firms carry a heavier burden than big ones.",
+   "script": "Following rules now costs Indian companies much more. India Inc spent 97,664 crore rupees on compliance in 2025-26, compared with 25,832 crore rupees in 2014. This covers 4,546 listed companies. At Nifty 50 firms, the cost equals 2.78 percent of net profit. For firms outside the Nifty 500, it is 7.4 to 8.4 percent. So the burden falls much harder on smaller companies. That could squeeze their profits, and smaller firms may push for simpler rules.",
+   "visual": "business office",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "business office",
+    "documents paperwork",
+    "financial chart screen"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 15,
+   "section": "Economy & Policy",
+   "headline": "PM Internship Scheme to become a full programme",
+   "on_screen": "PM Internship Scheme goes full programme in 2027",
+   "key_numbers": [
+    "10 million opportunities",
+    "Over five years",
+    "About 2 million a year"
+   ],
+   "why": "Work experience for young people at scale.",
+   "script": "The PM Internship Scheme will become a full programme from 2027. It aims to offer 10 million internship opportunities over five years. That works out to about 2 million a year. For young people, it offers a first taste of work. For companies, it offers access to trainees. It could help young job seekers, but the scale is large, so the number of firms that join will matter. Watch how many companies sign up in the first year.",
+   "visual": "young professionals office",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "young professionals office",
+    "students graduation",
+    "business office"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 16,
+   "section": "Economy & Policy",
+   "headline": "India eases duty on bulk Scotch",
+   "on_screen": "Temporary 75% duty on bulk Scotch",
+   "key_numbers": [
+    "Duty 75% (temporary)",
+    "Normal 110%",
+    "Imports Rs 1,008.74 cr Apr-Sep"
+   ],
+   "why": "A thaw with the UK makes some whisky cheaper to import.",
+   "script": "About 1 million litres of Scotch whisky have been released after a thaw in India-UK ties. India agreed a temporary 75 percent duty on bulk Scotch. Under the other spirits heading, the duty is 110 percent. So, bulk Scotch gets cheaper to bring in. For example, on 100 rupees of value, duty falls from 110 rupees to 75 rupees. UK imports under the whisky tariff heading more than doubled to 1,008.74 crore rupees in April to September, from 424 crore. The 75 percent rate is temporary, so watch what comes next.",
+   "visual": "whisky glass bar",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "whisky glass bar",
+    "shipping port",
+    "bottles warehouse"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 17,
+   "section": "Economy & Policy",
+   "headline": "Delhi's new excise policy raises duty on costly liquor",
+   "on_screen": "Delhi excise policy: higher duty on imported spirits",
+   "key_numbers": [
+    "Duty 85% to 100%",
+    "Retail margin 5-15%",
+    "VAT 25%"
+   ],
+   "why": "Premium bottles in Delhi may get costlier.",
+   "script": "Delhi's new excise policy raises duties on costlier liquor. Duty now rises with wholesale price slabs. On the first 1,000 rupees of wholesale price, duty on imported spirits goes from 85 percent to 100 percent. So, on a bottle with a 1,000 rupee wholesale price, duty rises from 850 rupees to 1,000. Retail margin becomes flexible at 5 to 15 percent, instead of a fixed 100 rupees a bottle. VAT of 25 percent still applies. Premium bottles may get costlier, which looks negative for sellers of imported spirits in Delhi.",
+   "visual": "whisky glass bar",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "liquor store shelves",
+    "whisky glass bar",
+    "city street night"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 18,
+   "section": "Economy & Policy",
+   "headline": "India's first integrated rare earth magnet plant starts",
+   "on_screen": "First integrated rare earth magnet plant opens",
+   "key_numbers": [
+    "Sintered NdFeB magnets",
+    "Metals to magnets under one roof"
+   ],
+   "why": "Less need to import magnets used in industry.",
+   "script": "India's first integrated plant for rare earth permanent magnets is starting up. It will make sintered neodymium iron boron magnets. The plant takes rare earth oxides and turns them into metals, alloys, powder and finished magnets. India imports these today to meet industry needs. So a local plant could cut that dependence on imports. It could help makers of motors and electric vehicles, though the plant's size matters. Watch how much it can produce.",
+   "visual": "factory industrial machinery",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "factory industrial machinery",
+    "electric motor",
+    "industrial lab"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 19,
+   "section": "Economy & Policy",
+   "headline": "Reliance and Adani expand in coal mining",
+   "on_screen": "Reliance, Adani win in coal block auction",
+   "key_numbers": [
+    "Over 43.8 bn tonnes offered",
+    "Reliance: two Odisha blocks",
+    "Forward e-auction 7-10 Dec"
+   ],
+   "why": "Two of India's biggest groups are growing in coal.",
+   "script": "Reliance Industries and the Adani group have done well in the latest commercial coal mine auction. The auction placed more than 43.8 billion tonnes of coal resources with private and state-owned companies. Reliance won two blocks in Odisha's Ib Valley coalfield. Adani Enterprises' subsidiary won a block in Sundargarh. For Adani, this adds a big resource to its coal-power business. For Reliance, it is a first step into commercial mining. Production at one big Odisha block is due to start from April 2028.",
+   "visual": "coal mine",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "coal mine",
+    "power plant",
+    "industrial machinery"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 20,
+   "section": "Economy & Policy",
+   "headline": "Pilot duty rules row heads to court",
+   "on_screen": "DGCA extends pilot duty relaxations to March 2027",
+   "key_numbers": [
+    "Extended to 31 Mar 2027",
+    "Delhi High Court case"
+   ],
+   "why": "A fight between flexibility for airlines and rest for pilots.",
+   "script": "The aviation regulator DGCA has extended its temporary relaxations in pilot duty rules to 31 March 2027. The pilots' group ALPA India objects. The new fatigue management system has sparked debate over flexibility and safety. The matter is now before the Delhi High Court. For airlines, relaxed rules give more room to plan flights. For pilots, the worry is tiredness. Watch the court's next hearing.",
+   "visual": "airport aircraft",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "airport aircraft",
+    "airplane cockpit",
+    "airport terminal"
+   ]
+  },
+  {
+   "type": "transition",
+   "section": "Corporate India & Business",
+   "on_screen": "Maruti, Reliance, PepsiCo and more",
+   "script": "Finally, corporate India: Maruti, Reliance, PepsiCo, OYO, ITC Hotels and more."
+  },
+  {
+   "type": "story",
+   "rank": 21,
+   "section": "Corporate & Business",
+   "headline": "Supplier fire may hurt Maruti's December output",
+   "on_screen": "Manesar fire may disrupt Maruti production",
+   "key_numbers": [
+    "Haryana plants at risk",
+    "Gujarat plant unaffected",
+    "Nov retail sales +21.2%"
+   ],
+   "why": "Lost production hurts more when demand is strong.",
+   "script": "A fire at a supplier's factory in Manesar on Saturday could disrupt Maruti Suzuki's production at its Haryana plants. Its Gujarat plant is not affected. Maruti has warned this could hit December output and dispatches. Separately, India's November retail vehicle sales rose 21.2 percent from a year earlier, a record. So any lost production matters more when demand is this strong. This looks negative for Maruti's December volumes. Watch how soon the supplier restarts.",
+   "visual": "car factory assembly line",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "car factory assembly line",
+    "cars showroom",
+    "industrial fire safety"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 22,
+   "section": "Corporate & Business",
+   "headline": "Reliance's Jamnagar fuel exports to EU hit a high",
+   "on_screen": "Jamnagar fuel shipments to EU at post-ban high",
+   "key_numbers": [
+    "16 cargoes in November",
+    "Up 60% from 10 in Oct",
+    "Russian crude about 30% of imports"
+   ],
+   "why": "Reliance is selling more fuel to Europe despite the ban.",
+   "script": "Fuel shipments from Reliance's Jamnagar refinery to the EU hit their highest monthly level since the EU ban began in January 2026. The EU received 16 cargoes in November, up 60 percent from 10 in October. The refinery supplied about 89 percent of the 18 cargoes from refineries that use Russian crude. Russian oil was about 30 percent of Jamnagar's crude imports from September to November, the same as before. India's Russian crude imports fell 18 percent in volume from October. Shipments to the US fell in value to 51 million euros from 94 million. That could help Reliance's export earnings, but a tighter EU ban would look negative.",
+   "visual": "oil refinery",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "oil refinery",
+    "oil tanker ship",
+    "industrial plant night"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 23,
+   "section": "Corporate & Business",
+   "headline": "PepsiCo plans to double its India business",
+   "on_screen": "PepsiCo India aims to double in five years",
+   "key_numbers": [
+    "Invest Rs 5,700 cr by 2030",
+    "Business to double in 5 years"
+   ],
+   "why": "A big global brand is betting on Indian demand.",
+   "script": "PepsiCo plans to double its India business in the next five years. It will invest 5,700 crore rupees by 2030 to add factory capacity and strengthen its supply chain. India's chief executive says it is one of 43 key markets for global growth. He called India a big market where the brand's reach is still low. That means a lot of room to grow. This could help India's food and snack supply chain and local jobs. Watch how fast new capacity comes up.",
+   "visual": "factory snacks production",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "factory snacks production",
+    "supermarket shelves",
+    "delivery trucks"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 24,
+   "section": "Corporate & Business",
+   "headline": "OYO's parent to focus on cutting debt",
+   "on_screen": "PRISM (OYO) plans Rs 3,350 crore IPO, debt first",
+   "key_numbers": [
+    "IPO Rs 3,350 cr",
+    "Operating cash flow Rs 2,500 cr",
+    "Finance cost about Rs 1,400 cr"
+   ],
+   "why": "Debt, not buying companies, is the priority.",
+   "script": "OYO's parent, PRISM, plans a 3,350 crore rupee IPO. Its chief says the company will focus on cutting debt, not on buying other firms. Last year it made about 2,500 crore rupees from operations, but paid about 1,400 crore in finance costs. That means about 56 rupees of every 100 rupees of operating cash goes to finance costs. Paying down debt could ease that load. That could help its balance sheet, so watch how much of the IPO money goes to debt.",
+   "visual": "hotel lobby",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "hotel lobby",
+    "hotel room",
+    "business office"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 25,
+   "section": "Corporate & Business",
+   "headline": "Premji Invest names a new CEO",
+   "on_screen": "Premji Invest: Vadapally to be CEO from 1 April",
+   "key_numbers": [
+    "Manages over $20 bn",
+    "Plans Rs 1,000 cr+ in deeptech",
+    "CEO from 1 April"
+   ],
+   "why": "A big investor is planning a deeptech push.",
+   "script": "Premji Invest has named Ravi Kiran Vadapally as its new chief executive from first April. T K Kurien steps down. The firm manages more than 20 billion dollars. It has committed at least 1,000 crore rupees over three years to early-stage deeptech companies. Deeptech means firms built on hard science and engineering. That could help young deeptech startups looking for money. Watch the first deals under the new chief.",
+   "visual": "business office",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "business office",
+    "startup team meeting",
+    "financial chart screen"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 26,
+   "section": "Corporate & Business",
+   "headline": "Volkswagen India looks at CNG cars",
+   "on_screen": "Volkswagen India evaluates CNG option",
+   "key_numbers": [
+    "22-23% buyers prefer CNG",
+    "New sub-4m SUV next year"
+   ],
+   "why": "More choice for buyers who want lower running costs.",
+   "script": "Volkswagen India is looking at offering cars that run on CNG. The company says about 22 to 23 percent of Indian buyers prefer CNG, so it is a big chance. It plans to launch new SUVs under four metres next year. It also wants to enter fully electric cars by the end of the decade, once the market is ready. Smaller SUVs sell well in India, so this could help its sales. Watch for the CNG decision.",
+   "visual": "car showroom",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "car showroom",
+    "car factory assembly line",
+    "highway traffic"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 27,
+   "section": "Corporate & Business",
+   "headline": "ITC Hotels plans over 250 hotels by 2031",
+   "on_screen": "ITC Hotels targets 250+ hotels by 2031",
+   "key_numbers": [
+    "155 hotels now",
+    "250+ hotels by 2031",
+    "22,000 keys"
+   ],
+   "why": "A big hotel expansion plan.",
+   "script": "ITC Hotels plans to grow to more than 250 hotels and 22,000 rooms by 2031. It has 155 hotels today. That means adding about 95 hotels. Spread over five years, that is roughly 19 new hotels a year. More hotels could help the company grow its income. But building at this pace needs money and good locations. Watch how many new hotels open each year.",
+   "visual": "luxury hotel lobby",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "luxury hotel lobby",
+    "hotel room",
+    "city skyline"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 28,
+   "section": "Corporate & Business",
+   "headline": "Amway India's loss widens",
+   "on_screen": "Amway India FY26 loss widens to Rs 85 crore",
+   "key_numbers": [
+    "Loss Rs 85 cr",
+    "Revenue Rs 1,174.45 cr (+2.28%)"
+   ],
+   "why": "Sales are almost flat while losses grow.",
+   "script": "Amway India's loss widened to 85 crore rupees in FY26. Its revenue was 1,174.45 crore rupees, up just 2.28 percent. So the loss is about 7 rupees for every 100 rupees of sales. Slow sales growth and a bigger loss look negative for the company. It will need to grow faster or cut costs to turn the corner. Watch the next results for any change.",
+   "visual": "business office",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "business office",
+    "financial chart screen",
+    "documents paperwork"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 29,
+   "section": "Corporate & Business",
+   "headline": "Reliance relaunches Brylcreem in men's grooming",
+   "on_screen": "RCPL relaunches Brylcreem in Rs 6,400 crore market",
+   "key_numbers": [
+    "Men's grooming Rs 6,400 cr"
+   ],
+   "why": "Reliance is entering a crowded personal care market.",
+   "script": "Reliance's consumer arm, RCPL, is relaunching the Brylcreem brand in India. The men's grooming market is worth about 6,400 crore rupees. Reliance already had success with its Campa drink brand. But experts doubt that Brylcreem can repeat a Campa-style success. Grooming has many strong rivals. So it could take time and spending to win shelf space. Watch how the brand is priced.",
+   "visual": "grooming products shelf",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "grooming products shelf",
+    "supermarket shelves",
+    "barber shop"
+   ]
+  },
+  {
+   "type": "story",
+   "rank": 30,
+   "section": "Corporate & Business",
+   "headline": "KJS Cement plans a Bihar grinding unit",
+   "on_screen": "KJS Cement to invest Rs 600-700 crore in Bihar",
+   "key_numbers": [
+    "Rs 600-700 cr",
+    "2 million tonne unit"
+   ],
+   "why": "More cement capacity in Bihar.",
+   "script": "KJS Cement plans to invest 600 to 700 crore rupees in a grinding unit in Bihar. The unit will have a capacity of 2 million tonnes a year. A grinding unit mixes and grinds materials into finished cement. For example, at 600 crore rupees, the cost works out to about 3,000 rupees per tonne of yearly capacity. More local capacity could help builders in Bihar. Watch when construction starts.",
+   "visual": "cement plant",
+   "source": "Financial Express; Business Standard (Hindi)",
+   "visuals": [
+    "cement plant",
+    "construction site",
+    "industrial machinery"
+   ]
+  },
+  {
+   "type": "outro",
+   "on_screen": "That's the brief for today",
+   "script": "That's the brief for today. The main theme is possible Budget tax changes and new trade deals, while rising interest rates change the game for savers and borrowers. If you found this useful, please subscribe to India Money Decoded for tomorrow's edition. This video is for informational and educational purposes only. It is not investment advice. Please conduct your own research before making any financial decisions.",
+   "visuals": [
+    "city skyline night",
+    "stock market chart"
+   ]
+  }
+ ]
+}
